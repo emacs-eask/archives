@@ -2919,13 +2919,13 @@
 		 ("Lassi Kortela" . "lassi@lassi.io"))
 		(:maintainer "Lassi Kortela" . "lassi@lassi.io"))])
  (asciidoc-mode .
-		[(0 1 0 1 -4 20261112 939)
+		[(0 1 0 1 -4 20261129 1615)
 		 ((emacs
 		   (30 1)))
 		 "Major mode for AsciiDoc markup" tar
 		 ((:url . "https://github.com/bbatsov/asciidoc-mode")
-		  (:commit . "75631bf0a22c2247ff4bd4f79ac71828167447c9")
-		  (:revdesc . "75631bf0a22c")
+		  (:commit . "05eae20a9bb26e452bddb34b19d1b5a7d75eb112")
+		  (:revdesc . "05eae20a9bb2")
 		  (:keywords "text" "asciidoc" "languages" "tree-sitter")
 		  (:authors
 		   ("Bozhidar Batsov" . "bozhidar@batsov.dev"))
@@ -8764,7 +8764,7 @@
 		(:commit . "c2bb425eaff0975e0c7081f282d291f7853f8376")
 		(:revdesc . "c2bb425eaff0"))])
  (cider .
-	[(0 1 0 1 -4 20261129 950)
+	[(0 1 0 1 -4 20261129 1439)
 	 ((emacs
 	   (28))
 	  (clojure-mode
@@ -8785,8 +8785,8 @@
 	   (0 4 1)))
 	 "Clojure Interactive Development Environment that Rocks" tar
 	 ((:url . "https://www.github.com/clojure-emacs/cider")
-	  (:commit . "4c15152123c39779987b10d7299dc5554d8999d3")
-	  (:revdesc . "4c15152123c3")
+	  (:commit . "dde5a4dce9f383b4711fe8948020b2ad5121ee00")
+	  (:revdesc . "dde5a4dce9f3")
 	  (:keywords "languages" "clojure" "cider")
 	  (:authors
 	   ("Tim King" . "kingtim@gmail.com")
@@ -16717,6 +16717,20 @@
 		 (:maintainers
 		  ("Jonas Bernoulli" . "emacs.dim-autoload@jonas.bernoulli.dev"))
 		 (:maintainer "Jonas Bernoulli" . "emacs.dim-autoload@jonas.bernoulli.dev"))])
+ (dim-line-numbers .
+		   [(0 1 0 1 -4 20261129 253)
+		    ((emacs
+		      (27 1)))
+		    "Dim line numbers in inactive windows" tar
+		    ((:url . "https://github.com/mkleehammer/dim-line-numbers")
+		     (:commit . "e0621810928e923a5cf09f9b4eba9b27dff8aa50")
+		     (:revdesc . "e0621810928e")
+		     (:keywords "faces" "convenience")
+		     (:authors
+		      ("Michael Kleehammer" . "michael@kleehammer.com"))
+		     (:maintainers
+		      ("Michael Kleehammer" . "michael@kleehammer.com"))
+		     (:maintainer "Michael Kleehammer" . "michael@kleehammer.com"))])
  (dime .
        [(0 1 0 1 -4 20260212 8)
 	((emacs
@@ -19554,7 +19568,7 @@
 	   ("Alexis" . "flexibeast@gmail.com"))
 	  (:maintainer "Alexis" . "flexibeast@gmail.com"))])
  (eca .
-      [(0 1 0 1 -4 20261127 1421)
+      [(0 1 0 1 -4 20261129 1723)
        ((emacs
 	 (28 1))
 	(dash
@@ -19569,8 +19583,8 @@
 	 (30 1)))
        "AI pair programming via ECA (Editor Code Assistant)" tar
        ((:url . "https://github.com/editor-code-assistant/eca-emacs")
-	(:commit . "07dc7ee246372f9508605312fdbcde5edd0b4b0d")
-	(:revdesc . "07dc7ee24637")
+	(:commit . "ee6042e1012232e4046e89bd89c33ccd3054dd88")
+	(:revdesc . "ee6042e10122")
 	(:keywords "tools")
 	(:authors
 	 ("Eric Dallo" . "ercdll1337@gmail.com"))
@@ -26025,15 +26039,15 @@
 			  (:revdesc . "0d245edcfcd9")
 			  (:keywords "faces"))])
  (ewc .
-      [(0 1 0 1 -4 20261104 1013)
+      [(0 1 0 1 -4 20261129 1438)
        ((emacs
 	 (28 2))
 	(lgr
 	 (0 1 0)))
        "Wayland client in Elisp" tar
        ((:url . "http://perma-curious.eu/repo-ewx/")
-	(:commit . "466f12c9327c3ed26acb52b68a64be978706e391")
-	(:revdesc . "466f12c9327c")
+	(:commit . "00bcdeb2fcf01cec5cc490aa664dd5450b8a1043")
+	(:revdesc . "00bcdeb2fcf0")
 	(:keywords "unix")
 	(:authors
 	 ("Michael Bauer" . "michael-bauer@posteo.de"))
@@ -36750,15 +36764,15 @@
 		(:revdesc . "8c70b48fe5fb")
 		(:keywords "faces"))])
  (helm .
-       [(0 1 0 1 -4 20261121 1737)
+       [(0 1 0 1 -4 20261129 1935)
 	((helm-core
 	  (4 0 9))
 	 (wfnames
 	  (1 2)))
 	"Helm is an Emacs incremental and narrowing framework" tar
 	((:url . "https://emacs-helm.github.io/helm/")
-	 (:commit . "5241b6ae8208f9c5d5bf32b63adceeac88f51f09")
-	 (:revdesc . "5241b6ae8208")
+	 (:commit . "b850bc45c3870d7586cdc877676b76437caf8858")
+	 (:revdesc . "b850bc45c387")
 	 (:keywords "helm" "convenience" "files" "buffers" "grep" "completion" "lisp" "matching" "tools" "help" "package")
 	 (:authors
 	  ("Thierry Volpiatto" . "thievol@posteo.net"))
@@ -37239,15 +37253,15 @@
 		  ("Daniel Ralston" . "Sodel-the-Vociferous@users.noreply.github.com"))
 		 (:maintainer "Daniel Ralston" . "Sodel-the-Vociferous@users.noreply.github.com"))])
  (helm-core .
-	    [(0 1 0 1 -4 20261105 1842)
+	    [(0 1 0 1 -4 20261129 727)
 	     ((emacs
 	       (25 1))
 	      (async
 	       (2 0)))
 	     "Development files for Helm" tar
 	     ((:url . "https://emacs-helm.github.io/helm/")
-	      (:commit . "2db8969b52fa316bc44da562317538a2eb7cfc5c")
-	      (:revdesc . "2db8969b52fa")
+	      (:commit . "636971e4aec2d5ec8a42cf40528abe3e303006aa")
+	      (:revdesc . "636971e4aec2")
 	      (:authors
 	       ("Thierry Volpiatto" . "thievol@posteo.net"))
 	      (:maintainers
@@ -40762,13 +40776,13 @@
 	   ("Oleh Krehel" . "ohwoeowho@gmail.com"))
 	  (:maintainer "Oleh Krehel" . "ohwoeowho@gmail.com"))])
  (hyperbole .
-	    [(0 1 0 1 -4 20261123 1400)
+	    [(0 1 0 1 -4 20261129 1509)
 	     ((emacs
 	       (28)))
 	     "GNU Hyperbole: The Everyday Hypertextual Information Manager" tar
 	     ((:url . "http://www.gnu.org/software/hyperbole")
-	      (:commit . "3e14aa96188921d30e3a2c3f14017b53553deed7")
-	      (:revdesc . "3e14aa961889")
+	      (:commit . "fd7e3dc5acc48f4feb097a3054feaafb1be50cde")
+	      (:revdesc . "fd7e3dc5acc4")
 	      (:keywords "comm" "convenience" "files" "frames" "hypermedia" "languages" "mail" "matching" "mouse" "multimedia" "outlines" "tools" "wp")
 	      (:authors
 	       ("Robert Weiner" . "rsw@gnu.org"))
@@ -49950,6 +49964,22 @@
 	   (:maintainers
 	    ("Jamie Cui" . "jamie.cui@outlook.com"))
 	   (:maintainer "Jamie Cui" . "jamie.cui@outlook.com"))])
+ (magento-cache-clean .
+		      [(0 1 0 1 -4 20261129 1245)
+		       ((emacs
+			 (30 1))
+			(transient
+			 (0 7 2)))
+		       "Emacs integration for magento-cache-clean" tar
+		       ((:url . "https://github.com/emacs-magento/magento-cache-clean.el")
+			(:commit . "eb2bd1f3e542fcee0de3a0a7d086ae2d86c79978")
+			(:revdesc . "eb2bd1f3e542")
+			(:keywords "tools" "processes")
+			(:authors
+			 ("Piotr Kwiecinski" . "piotr.kwiecinski@codemanufacture.com"))
+			(:maintainers
+			 ("Piotr Kwiecinski" . "piotr.kwiecinski@codemanufacture.com"))
+			(:maintainer "Piotr Kwiecinski" . "piotr.kwiecinski@codemanufacture.com"))])
  (magic-filetype .
 		 [(0 2 0 1 -4 20240130 1805)
 		  ((emacs
@@ -49976,6 +50006,20 @@
 		      ((:url . "http://zk-phi.github.io/")
 		       (:commit . "0b07e77490c6167aab26e9be36cf0f4a6b23c80c")
 		       (:revdesc . "0b07e77490c6"))])
+ (magicalii-mode .
+		 [(0 1 0 1 -4 20261126 2312)
+		  ((emacs
+		    (25 1)))
+		  "Major mode for VnmrJ MAGICAL II macros" tar
+		  ((:url . "https://github.com/tesch1/magical-ii-mode")
+		   (:commit . "bc08b1209051e8c60817906128beac4cdee8d499")
+		   (:revdesc . "bc08b1209051")
+		   (:keywords "languages")
+		   (:authors
+		    ("michael tesch" . "tesch1@gmail.com"))
+		   (:maintainers
+		    ("michael tesch" . "tesch1@gmail.com"))
+		   (:maintainer "michael tesch" . "tesch1@gmail.com"))])
  (magik-mode .
 	     [(0 1 0 1 -4 20261012 908)
 	      ((emacs
@@ -54389,6 +54433,24 @@
 	       (:maintainers
 		("Ivan Malison" . "IvanMalison@gmail.com"))
 	       (:maintainer "Ivan Malison" . "IvanMalison@gmail.com"))])
+ (multi-magit .
+	      [(0 1 0 1 -4 20261128 2132)
+	       ((emacs
+		 (25 1))
+		(magit
+		 (3 3 0))
+		(dash
+		 (2 11 0)))
+	       "Multi-repo support for Magit" tar
+	       ((:url . "https://github.com/luismbo/multi-magit")
+		(:commit . "6b19c6896ee572db07767c532641c8e36952e825")
+		(:revdesc . "6b19c6896ee5")
+		(:keywords "git" "tools" "vc" "magit")
+		(:authors
+		 ("Luis Oliveira" . "loliveira@common-lisp.net"))
+		(:maintainers
+		 ("Luis Oliveira" . "loliveira@common-lisp.net"))
+		(:maintainer "Luis Oliveira" . "loliveira@common-lisp.net"))])
  (multi-project .
 		[(0 1 0 1 -4 20260513 1126)
 		 ((emacs
@@ -55274,13 +55336,13 @@
 	     ("Jacek Sliwerski" . "rzyj@o2.pl"))
 	    (:maintainer "Jacek Sliwerski" . "rzyj@o2.pl"))])
  (neocaml .
-	  [(0 1 0 1 -4 20261129 1225)
+	  [(0 1 0 1 -4 20261129 1236)
 	   ((emacs
 	     (29 1)))
 	   "Major mode for OCaml code" tar
 	   ((:url . "https://github.com/bbatsov/neocaml")
-	    (:commit . "6ba7e3a8e22cd0e78e160bd06f3f2a28ee2aeead")
-	    (:revdesc . "6ba7e3a8e22c")
+	    (:commit . "7f97cfe837f0083c390a565a79e158f76e169ffd")
+	    (:revdesc . "7f97cfe837f0")
 	    (:keywords "languages" "ocaml" "ml")
 	    (:authors
 	     ("Bozhidar Batsov" . "bozhidar@batsov.dev"))
@@ -61887,6 +61949,22 @@
 		(:commit . "5ac74960231db0bf7783c2ba7a19a60f582e91ab")
 		(:revdesc . "5ac74960231d")
 		(:keywords "files" "outlines"))])
+ (org-roam-viz .
+	       [(0 1 1 -4 20261122 1257)
+		((emacs
+		  (28 1))
+		 (org-roam
+		  (2 3 1)))
+		"Vizualisation" tar
+		((:url . "https://github.com/mtekman/org-roam-viz")
+		 (:commit . "752ddba6bf9d04e98c6bda8a97464fd74ec8ff75")
+		 (:revdesc . "752ddba6bf9d")
+		 (:keywords "outlines")
+		 (:authors
+		  ("Mehmet Tekman" . "mtekman89@gmail.com"))
+		 (:maintainers
+		  ("Mehmet Tekman" . "mtekman89@gmail.com"))
+		 (:maintainer "Mehmet Tekman" . "mtekman89@gmail.com"))])
  (org-ros .
 	  [(0 1 0 1 -4 20251102 1408)
 	   ((emacs
@@ -68948,15 +69026,15 @@
 	       ("vmargb" . "https://github.com/vmargb"))
 	      (:maintainer "vmargb" . "https://github.com/vmargb"))])
  (projectile .
-	     [(0 1 0 1 -4 20261129 1010)
+	     [(0 1 0 1 -4 20261129 1413)
 	      ((emacs
 		(28 1))
 	       (compat
 		(30)))
 	      "Manage and navigate projects in Emacs easily" tar
 	      ((:url . "https://github.com/bbatsov/projectile")
-	       (:commit . "8d7d2c3f8a056837d47181ec739faef98c188ed4")
-	       (:revdesc . "8d7d2c3f8a05")
+	       (:commit . "ae9d936d1a249a60723e25d13a5d8902780472f3")
+	       (:revdesc . "ae9d936d1a24")
 	       (:keywords "project" "convenience")
 	       (:authors
 		("Bozhidar Batsov" . "bozhidar@batsov.dev"))
@@ -71243,7 +71321,7 @@
 	  ("Antoine Kalmbach" . "ane@iki.fi"))
 	 (:maintainer "Antoine Kalmbach" . "ane@iki.fi"))])
  (rau .
-      [(0 1 0 1 -4 20261127 1621)
+      [(0 1 0 1 -4 20261129 1509)
        ((emacs
 	 (31 1))
 	(ewc
@@ -71252,8 +71330,8 @@
 	 (0 1 0)))
        "Wayland Window Manager based on River" tar
        ((:url . "https://github.com/thkoch2001/rau")
-	(:commit . "bca533776f4264c5b0cf996c450d73fdf3b30df6")
-	(:revdesc . "bca533776f42")
+	(:commit . "d1613025218fcaa1ebcb9cf5ddcdbaf64bd1494e")
+	(:revdesc . "d1613025218f")
 	(:keywords "frames")
 	(:authors
 	 ("Thomas Koch" . "thomas@koch.ro"))
