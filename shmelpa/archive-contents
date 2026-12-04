@@ -4801,13 +4801,13 @@
 		 ("Alon Tzarafi" . "alontzarafi@gmail.com"))
 		(:maintainer "Alon Tzarafi" . "alontzarafi@gmail.com"))])
  (bazel .
-	[(0 1 0 1 -4 20261203 1916)
+	[(0 1 0 1 -4 20261204 432)
 	 ((emacs
 	   (30 1)))
 	 "Bazel support for Emacs" tar
 	 ((:url . "https://github.com/bazel-contrib/bazel.el")
-	  (:commit . "4779558da3e0c4abefe94e25f8d92b0cd9b059ff")
-	  (:revdesc . "4779558da3e0")
+	  (:commit . "263fdffe92214788b67427835ac3bc82312d8024")
+	  (:revdesc . "263fdffe9221")
 	  (:keywords "build tools" "languages"))])
  (bbcode-mode .
 	      [(2 3 0 1 -4 20231215 1539)
@@ -7013,13 +7013,13 @@
 	   ("Adam Porter" . "adam@alphapapa.net"))
 	  (:maintainer "Adam Porter" . "adam@alphapapa.net"))])
  (burnish .
-	  [(0 1 0 1 -4 20261109 617)
+	  [(0 1 0 1 -4 20261204 1)
 	   ((emacs
 	     (30 1)))
 	   "Automate Org export and view" tar
 	   ((:url . "https://github.com/kickingvegas/burnish")
-	    (:commit . "aa7dc231a3f6d9f52a7bf3ee22313a42808d3eaf")
-	    (:revdesc . "aa7dc231a3f6")
+	    (:commit . "17aba86a1d75153ea9ea04d3781e9f34a44fb19b")
+	    (:revdesc . "17aba86a1d75")
 	    (:keywords "tools")
 	    (:authors
 	     ("Charles Y. Choi" . "kickingvegas@gmail.com"))
@@ -8764,7 +8764,7 @@
 		(:commit . "c2bb425eaff0975e0c7081f282d291f7853f8376")
 		(:revdesc . "c2bb425eaff0"))])
  (cider .
-	[(0 1 0 1 -4 20261129 1439)
+	[(0 1 0 1 -4 20261204 952)
 	 ((emacs
 	   (28))
 	  (clojure-mode
@@ -8785,8 +8785,8 @@
 	   (0 4 1)))
 	 "Clojure Interactive Development Environment that Rocks" tar
 	 ((:url . "https://www.github.com/clojure-emacs/cider")
-	  (:commit . "dde5a4dce9f383b4711fe8948020b2ad5121ee00")
-	  (:revdesc . "dde5a4dce9f3")
+	  (:commit . "58c1040c9076d7fdcf96742a81c4d50a09823042")
+	  (:revdesc . "58c1040c9076")
 	  (:keywords "languages" "clojure" "cider")
 	  (:authors
 	   ("Tim King" . "kingtim@gmail.com")
@@ -9939,15 +9939,15 @@
 		 ("Jason Milkins" . "jasonm23@gmail.com"))
 		(:maintainer "Jason Milkins" . "jasonm23@gmail.com"))])
  (clutch .
-	 [(0 1 0 1 -4 20261202 1221)
+	 [(0 1 0 1 -4 20261204 228)
 	  ((emacs
 	    (29 1))
 	   (transient
 	    (0 3 7)))
 	  "Interactive database client" tar
 	  ((:url . "https://github.com/LuciusChen/clutch")
-	   (:commit . "5fa867bee152b899b0923a1614bce5906927636c")
-	   (:revdesc . "5fa867bee152")
+	   (:commit . "d4708731b2e08ef17dfd566ba8979920cf764f97")
+	   (:revdesc . "d4708731b2e0")
 	   (:keywords "comm" "data" "tools")
 	   (:authors
 	    ("Lucius Chen" . "chenyh572@gmail.com"))
@@ -13350,7 +13350,7 @@
 	     ("Robert Kirby" . "corsair.el.package@gmail.com"))
 	    (:maintainer "Robert Kirby" . "corsair.el.package@gmail.com"))])
  (cort .
-       [(0 1 0 1 -4 20261122 900)
+       [(0 1 0 1 -4 20261204 313)
 	((emacs
 	  (24 1))
 	 (ansi
@@ -13359,8 +13359,8 @@
 	  (0 7 1)))
 	"Simplify extended unit test framework" tar
 	((:url . "https://github.com/conao3/cort.el")
-	 (:commit . "34c371cc275187a8343a8503d478b58dee8f47ad")
-	 (:revdesc . "34c371cc2751")
+	 (:commit . "7aaa4b73fa95f6be82429375c3e326e8b7b88a58")
+	 (:revdesc . "7aaa4b73fa95")
 	 (:keywords "test" "lisp")
 	 (:authors
 	  ("Naoya Yamashita" . "conao3@gmail.com"))
@@ -15560,18 +15560,18 @@
 	  (:authors
 	   ("Masahiko Sato" . "masahiko@kuis.kyoto-u.ac.jp")))])
  (ddskk-posframe .
-		 [(0 1 0 1 -4 20261122 858)
+		 [(0 1 0 1 -4 20261204 120)
 		  ((emacs
 		    (26 1))
 		   (posframe
 		    (1 5 1))
 		   (ddskk
 		    (17 2)))
-		  "Show Henkan tooltip for ddskk via posframe" tar
+		  "Show DDSKK conversion candidates" tar
 		  ((:url . "https://github.com/conao3/ddskk-posframe.el")
-		   (:commit . "d468d62cbb5cd057a558ee920b7c62ea453d4e46")
-		   (:revdesc . "d468d62cbb5c")
-		   (:keywords "tooltip" "convenience" "posframe")
+		   (:commit . "768e208f7336195d4a47bdf7670427dbc34e2b84")
+		   (:revdesc . "768e208f7336")
+		   (:keywords "convenience" "i18n")
 		   (:authors
 		    ("Naoya Yamashita" . "conao3@gmail.com"))
 		   (:maintainers
@@ -17039,21 +17039,23 @@
 		  ("Matúš Goljer" . "matus.goljer@gmail.com"))
 		 (:maintainer "Matúš Goljer" . "matus.goljer@gmail.com"))])
  (dired-git .
-	    [(0 1 0 1 -4 20261122 859)
+	    [(0 1 0 1 -4 20261204 54)
 	     ((emacs
 	       (26 1))
 	      (async-await
 	       (1 0))
+	      (promise
+	       (1 1))
 	      (async
 	       (1 9 4))
 	      (all-the-icons
 	       (2 2 0))
 	      (ppp
 	       (1 0 0)))
-	     "Git integration for dired" tar
+	     "Git integration for Dired" tar
 	     ((:url . "https://github.com/conao3/dired-git.el")
-	      (:commit . "931f41918ac903d907b40d217a4a99de158fbc95")
-	      (:revdesc . "931f41918ac9")
+	      (:commit . "a518325e6c298afb0238e1ef9c8103bb1a09e433")
+	      (:revdesc . "a518325e6c29")
 	      (:keywords "tools")
 	      (:authors
 	       ("Naoya Yamashita" . "conao3@gmail.com"))
@@ -17185,13 +17187,13 @@
 		("Matúš Goljer" . "matus.goljer@gmail.com"))
 	       (:maintainer "Matúš Goljer" . "matus.goljer@gmail.com"))])
  (dired-lsi .
-	    [(0 1 0 1 -4 20261122 1018)
+	    [(0 1 0 1 -4 20261204 50)
 	     ((emacs
 	       (26 1)))
-	     "Add memo to directory and show it in dired" tar
+	     "Show directory descriptions in Dired" tar
 	     ((:url . "https://github.com/conao3/dired-lsi.el")
-	      (:commit . "c0f67082d095ed480969336a5a7b87dd77b2ef58")
-	      (:revdesc . "c0f67082d095")
+	      (:commit . "9ff1fda21b82b3766b2f22baf61d88c6647160b9")
+	      (:revdesc . "9ff1fda21b82")
 	      (:keywords "convenience")
 	      (:authors
 	       ("Naoya Yamashita" . "conao3@gmail.com"))
@@ -17249,15 +17251,15 @@
 		     ("Jakub Kadlčík" . "frostyx@email.cz"))
 		    (:maintainer "Jakub Kadlčík" . "frostyx@email.cz"))])
  (dired-posframe .
-		 [(0 1 0 1 -4 20261122 918)
+		 [(0 1 0 1 -4 20261204 135)
 		  ((emacs
 		    (26 1))
 		   (posframe
 		    (0 7)))
 		  "Peep Dired items using posframe" tar
 		  ((:url . "https://github.com/conao3/dired-posframe.el")
-		   (:commit . "847270c1c49f378d92d45681dcdaa13316c6f345")
-		   (:revdesc . "847270c1c49f")
+		   (:commit . "3661f4c12f0c0b7053c63119b9e070d0ebfefd7b")
+		   (:revdesc . "3661f4c12f0c")
 		   (:keywords "convenience")
 		   (:authors
 		    ("Naoya Yamashita" . "conao3@gmail.com"))
@@ -18335,7 +18337,7 @@
 	  ("Katherine Whitlock" . "toroidal-code@gmail.com")
 	  ("Syohei YOSHIDA" . "syohex@gmail.com")))])
  (doom-modeline .
-		[(0 1 0 1 -4 20261203 1719)
+		[(0 1 0 1 -4 20261204 811)
 		 ((emacs
 		   (25 1))
 		  (compat
@@ -18348,8 +18350,8 @@
 		   (2 1 6)))
 		 "A minimal and modern mode-line" tar
 		 ((:url . "https://github.com/seagle0128/doom-modeline")
-		  (:commit . "64f7869b9e1f84ae48d2d3bf678f224cffa264c4")
-		  (:revdesc . "64f7869b9e1f")
+		  (:commit . "ef6a1e608b6ed98ec0ca29bc1a05b78301b64051")
+		  (:revdesc . "ef6a1e608b6e")
 		  (:keywords "faces" "mode-line")
 		  (:authors
 		   ("Vincent Zhang" . "seagle0128@gmail.com"))
@@ -21267,15 +21269,15 @@
 			      ("Lou Woell" . "lou@repetitions.de"))
 			     (:maintainer "Lou Woell" . "lou@repetitions.de"))])
  (elfeed-score .
-	       [(1 2 12 1 -4 20260419 349)
+	       [(1 3 0 1 -4 20261203 2153)
 		((emacs
 		  (26 1))
 		 (elfeed
 		  (3 3 0)))
 		"Gnus-style scoring for Elfeed" tar
 		((:url . "https://github.com/sp1ff/elfeed-score")
-		 (:commit . "f6d25f6c1c967822e75ff01ad4d57be1c80f480a")
-		 (:revdesc . "f6d25f6c1c96")
+		 (:commit . "df1dad43b713fbc5abee7b275e23d5fbfb61dda8")
+		 (:revdesc . "df1dad43b713")
 		 (:keywords "news")
 		 (:authors
 		  ("Michael Herstine" . "sp1ff@pobox.com"))
@@ -28833,7 +28835,7 @@
 		      ("Damien Cassou" . "damien@cassou.me"))
 		     (:maintainer "Damien Cassou" . "damien@cassou.me"))])
  (flycheck-indent .
-		  [(0 1 0 1 -4 20260516 852)
+		  [(0 1 0 1 -4 20261204 202)
 		   ((emacs
 		     (27 1))
 		    (indent-lint
@@ -28842,8 +28844,8 @@
 		     (36)))
 		   "Indent-lint frontend for flycheck" tar
 		   ((:url . "https://github.com/conao3/indent-lint.el")
-		    (:commit . "3660b10520d78dd545fd0c52d7e7a36dc602492d")
-		    (:revdesc . "3660b10520d7")
+		    (:commit . "0c10c4832094d060dfe235fb681b5e3b13bba6cb")
+		    (:revdesc . "0c10c4832094")
 		    (:keywords "tools")
 		    (:authors
 		     ("Naoya Yamashita" . "conao3@gmail.com"))
@@ -36767,15 +36769,15 @@
 		(:revdesc . "8c70b48fe5fb")
 		(:keywords "faces"))])
  (helm .
-       [(0 1 0 1 -4 20261130 1712)
+       [(0 1 0 1 -4 20261204 547)
 	((helm-core
 	  (4 0 9))
 	 (wfnames
 	  (1 2)))
 	"Helm is an Emacs incremental and narrowing framework" tar
 	((:url . "https://emacs-helm.github.io/helm/")
-	 (:commit . "65706d4314866ec7f9ef91501cf29f1a8bf33ce5")
-	 (:revdesc . "65706d431486")
+	 (:commit . "7a4c42ed4cdb18baa99566534ce36a93d33f487a")
+	 (:revdesc . "7a4c42ed4cdb")
 	 (:keywords "helm" "convenience" "files" "buffers" "grep" "completion" "lisp" "matching" "tools" "help" "package")
 	 (:authors
 	  ("Thierry Volpiatto" . "thievol@posteo.net"))
@@ -40329,13 +40331,13 @@
 	       ("Noah Friedman" . "friedman@prep.ai.mit.edu"))
 	      (:maintainer "Noah Friedman" . "friedman@prep.ai.mit.edu"))])
  (hotdesk .
-	  [(0 1 0 1 -4 20251125 2349)
+	  [(0 1 0 1 -4 20261204 114)
 	   ((emacs
 	     (29 3)))
 	   "Multiple buffer lists for projects & workspaces" tar
 	   ((:url . "https://github.com/j-hotlink/hotdesk")
-	    (:commit . "8d20f38edb3f7e53ee86bb408e020f4dc35c6c70")
-	    (:revdesc . "8d20f38edb3f")
+	    (:commit . "bad470e2ac51052646284f59019cb6f91d5a9eec")
+	    (:revdesc . "bad470e2ac51")
 	    (:keywords "convenience" "frames" "local")
 	    (:authors
 	     ("Jonathan Doull" . "jonathan@hotlink.technology"))
@@ -41116,15 +41118,15 @@
 	       ("Al Haji-Ali" . "abdo.haji.aliatgmail.com"))
 	      (:maintainer "Al Haji-Ali" . "abdo.haji.aliatgmail.com"))])
  (iceberg-theme .
-		[(0 1 0 1 -4 20261128 350)
+		[(0 1 0 1 -4 20261204 106)
 		 ((emacs
 		   (28 1))
 		  (solarized-theme
 		   (2 1 0)))
-		 "Well-designed, eye-friendly, dark blue color scheme" tar
+		 "Dark blue color theme" tar
 		 ((:url . "https://github.com/conao3/iceberg-theme.el")
-		  (:commit . "56ff3120a2a8ba7ef346936785ae92f57d29c685")
-		  (:revdesc . "56ff3120a2a8")
+		  (:commit . "7312c718c155b2ac6af43bfb6dcb3022b5b356c3")
+		  (:revdesc . "7312c718c155")
 		  (:keywords "convenience")
 		  (:authors
 		   ("Naoya Yamashita" . "conao3@gmail.com"))
@@ -41917,7 +41919,7 @@
 		 ("Terje Larsen" . "terlar@gmail.com"))
 		(:maintainer "Terje Larsen" . "terlar@gmail.com"))])
  (indent-lint .
-	      [(0 1 0 1 -4 20261122 905)
+	      [(0 1 0 1 -4 20261204 202)
 	       ((emacs
 		 (27 1))
 		(async-await
@@ -41928,8 +41930,8 @@
 		 (1 1)))
 	       "Async indentation checker" tar
 	       ((:url . "https://github.com/conao3/indent-lint.el")
-		(:commit . "4fa48adb3d98cf22480ee7503fa37cc158cec41b")
-		(:revdesc . "4fa48adb3d98")
+		(:commit . "0c10c4832094d060dfe235fb681b5e3b13bba6cb")
+		(:revdesc . "0c10c4832094")
 		(:keywords "tools")
 		(:authors
 		 ("Naoya Yamashita" . "conao3@gmail.com"))
@@ -45607,13 +45609,13 @@
 		  ("Ignasi Fosch" . "natx@y10k.ws"))
 		 (:maintainer "Ignasi Fosch" . "natx@y10k.ws"))])
  (keg .
-      [(0 1 0 1 -4 20261128 219)
+      [(0 1 0 1 -4 20261204 205)
        ((emacs
 	 (24 1)))
        "Modern Elisp package development system" tar
        ((:url . "https://github.com/conao3/keg.el")
-	(:commit . "0b5d9f6bc2c38080dc6091bdd607af4af5c0d473")
-	(:revdesc . "0b5d9f6bc2c3")
+	(:commit . "b975dad717249a9929b666db77c2df124d50807e")
+	(:revdesc . "b975dad71724")
 	(:keywords "convenience")
 	(:authors
 	 ("Naoya Yamashita" . "conao3@gmail.com"))
@@ -45621,13 +45623,13 @@
 	 ("Naoya Yamashita" . "conao3@gmail.com"))
 	(:maintainer "Naoya Yamashita" . "conao3@gmail.com"))])
  (keg-mode .
-	   [(0 0 1 1 -4 20220307 829)
+	   [(0 1 0 1 -4 20261204 158)
 	    ((emacs
 	      (24 4)))
 	    "Major mode for editing Keg files" tar
 	    ((:url . "https://github.com/conao3/keg.el")
-	     (:commit . "d2ef9cfaee1256849291cfade3d730667f55aaf2")
-	     (:revdesc . "d2ef9cfaee12")
+	     (:commit . "843ef9ca3df9512c5e8b72cfebaf8d4a461f0291")
+	     (:revdesc . "843ef9ca3df9")
 	     (:keywords "convenience")
 	     (:authors
 	      ("Naoya Yamashita" . "conao3@gmail.com"))
@@ -46657,7 +46659,7 @@
 		  ("Henry Newcomer" . "a.cliche.email@gmail.com"))
 		 (:maintainer "Henry Newcomer" . "a.cliche.email@gmail.com"))])
  (lambdapi-mode .
-		[(0 1 0 1 -4 20261202 1808)
+		[(0 1 0 1 -4 20261204 1035)
 		 ((emacs
 		   (27 1))
 		  (eglot
@@ -46668,8 +46670,8 @@
 		   (20190710 1527)))
 		 "A major mode for editing Lambdapi source code" tar
 		 ((:url . "https://github.com/Deducteam/lambdapi")
-		  (:commit . "853c5707e7a0175374f2a3982e285d984acac27b")
-		  (:revdesc . "853c5707e7a0")
+		  (:commit . "fe799f70bcfc08fa52c4922837249163029ed89a")
+		  (:revdesc . "fe799f70bcfc")
 		  (:keywords "languages")
 		  (:maintainers
 		   ("Deducteam" . "dedukti-dev@inria.fr"))
@@ -47120,13 +47122,13 @@
 			("Thomas Letan" . "lthms@soap.coffee"))
 		       (:maintainer "Thomas Letan" . "lthms@soap.coffee"))])
  (lazy .
-       [(0 1 0 1 -4 20261122 920)
+       [(0 1 0 1 -4 20261204 337)
 	((emacs
 	  (25)))
 	"Lazy evaluation library" tar
 	((:url . "https://github.com/conao3/lazy.el")
-	 (:commit . "8fd32e13bd04ca8f734e2f9a9c2ed07a60595693")
-	 (:revdesc . "8fd32e13bd04")
+	 (:commit . "372097bfcb9efe63dfd52696c01b7d2acfe2dd64")
+	 (:revdesc . "372097bfcb9e")
 	 (:keywords "lisp" "lazy")
 	 (:authors
 	  ("chuntaro" . "chuntaro@sakura-games.jp"))
@@ -47229,13 +47231,13 @@
 	     ("jixiuf" . "https://github.com/jixiuf"))
 	    (:maintainer "jixiuf" . "https://github.com/jixiuf"))])
  (leaf .
-       [(0 1 0 1 -4 20261128 507)
+       [(0 1 0 1 -4 20261204 319)
 	((emacs
 	  (24 1)))
 	"Simplify your init.el configuration, extended use-package" tar
 	((:url . "https://github.com/conao3/leaf.el")
-	 (:commit . "aab780a2689788fb7198292982eb64111f1d7d6b")
-	 (:revdesc . "aab780a26897")
+	 (:commit . "dbd7237b96288790fa43846c1a9d926bb42d5e59")
+	 (:revdesc . "dbd7237b9628")
 	 (:keywords "lisp" "settings")
 	 (:authors
 	  ("Naoya Yamashita" . "conao3@gmail.com"))
@@ -47243,7 +47245,7 @@
 	  ("Naoya Yamashita" . "conao3@gmail.com"))
 	 (:maintainer "Naoya Yamashita" . "conao3@gmail.com"))])
  (leaf-convert .
-	       [(0 1 0 1 -4 20261122 927)
+	       [(0 1 0 1 -4 20261204 202)
 		((emacs
 		  (26 1))
 		 (leaf
@@ -47254,8 +47256,8 @@
 		  (2 2 4)))
 		"Convert many format to leaf format" tar
 		((:url . "https://github.com/conao3/leaf-convert.el")
-		 (:commit . "c92e42df9938682271ae0b77f9b16efdf427d467")
-		 (:revdesc . "c92e42df9938")
+		 (:commit . "24108bfe231db9dba4005be943db094d208aea9b")
+		 (:revdesc . "24108bfe231d")
 		 (:keywords "tools")
 		 (:authors
 		  ("Naoya Yamashita" . "conao3@gmail.com"))
@@ -47263,7 +47265,7 @@
 		  ("Naoya Yamashita" . "conao3@gmail.com"))
 		 (:maintainer "Naoya Yamashita" . "conao3@gmail.com"))])
  (leaf-defaults .
-		[(0 1 0 1 -4 20261122 906)
+		[(0 1 0 1 -4 20261204 339)
 		 ((emacs
 		   (26 1))
 		  (leaf
@@ -47272,8 +47274,8 @@
 		   (2 0 8)))
 		 "Awesome leaf config collections" tar
 		 ((:url . "https://github.com/conao3/leaf-defaults.el")
-		  (:commit . "d670b1dc2ec9d22b670858439e1db1dab2d4da4e")
-		  (:revdesc . "d670b1dc2ec9")
+		  (:commit . "7f12664255c980014e584cfa751de5f249b7f9bf")
+		  (:revdesc . "7f12664255c9")
 		  (:keywords "convenience")
 		  (:authors
 		   ("Naoya Yamashita" . "conao3@gmail.com"))
@@ -47281,15 +47283,15 @@
 		   ("Naoya Yamashita" . "conao3@gmail.com"))
 		  (:maintainer "Naoya Yamashita" . "conao3@gmail.com"))])
  (leaf-keywords .
-		[(0 1 0 1 -4 20261122 940)
+		[(0 1 0 1 -4 20261204 338)
 		 ((emacs
 		   (24 4))
 		  (leaf
 		   (4 5 5)))
 		 "Additional leaf.el keywords for external packages" tar
 		 ((:url . "https://github.com/conao3/leaf-keywords.el")
-		  (:commit . "b7f12e0f5955e7cc824c45c6610bec4363964ebd")
-		  (:revdesc . "b7f12e0f5955")
+		  (:commit . "7c9982be626618155341675d211c74438c15c453")
+		  (:revdesc . "7c9982be6266")
 		  (:keywords "lisp" "settings")
 		  (:authors
 		   ("Naoya Yamashita" . "conao3@gmail.com"))
@@ -47297,7 +47299,7 @@
 		   ("Naoya Yamashita" . "conao3@gmail.com"))
 		  (:maintainer "Naoya Yamashita" . "conao3@gmail.com"))])
  (leaf-manager .
-	       [(0 1 0 1 -4 20261122 923)
+	       [(0 1 0 1 -4 20261204 101)
 		((emacs
 		  (26 1))
 		 (leaf
@@ -47306,27 +47308,27 @@
 		  (1 0))
 		 (ppp
 		  (2 1)))
-		"Configuration manager for leaf based init.el" tar
+		"Edit leaf blocks in your init file" tar
 		((:url . "https://github.com/conao3/leaf-manager.el")
-		 (:commit . "87eac3af495aa03352d56acd94e6a25156078b6f")
-		 (:revdesc . "87eac3af495a")
-		 (:keywords "convenience" "leaf")
+		 (:commit . "f339718780de9b3d9ccae39dfb301db621fc0fed")
+		 (:revdesc . "f339718780de")
+		 (:keywords "convenience")
 		 (:authors
 		  ("Naoya Yamashita" . "conao3@gmail.com"))
 		 (:maintainers
 		  ("Naoya Yamashita" . "conao3@gmail.com"))
 		 (:maintainer "Naoya Yamashita" . "conao3@gmail.com"))])
  (leaf-tree .
-	    [(0 1 0 1 -4 20260516 827)
+	    [(0 1 0 1 -4 20261204 144)
 	     ((emacs
 	       (25 1))
 	      (imenu-list
 	       (0 9)))
-	     "Interactive side-bar feature for init.el using leaf" tar
+	     "Sidebar for leaf configurations" tar
 	     ((:url . "https://github.com/conao3/leaf-tree.el")
-	      (:commit . "6c85ef64bb21ddbd64e70625dbd59b0539fac534")
-	      (:revdesc . "6c85ef64bb21")
-	      (:keywords "convenience" "leaf")
+	      (:commit . "219038d418eaf1d4f5be9431f035fa998f502e84")
+	      (:revdesc . "219038d418ea")
+	      (:keywords "convenience")
 	      (:authors
 	       ("Naoya Yamashita" . "conao3@gmail.com"))
 	      (:maintainers
@@ -50738,7 +50740,7 @@
 	      (:commit . "605b01505ba30589c77ebb4c96834b5072ccbdd4")
 	      (:revdesc . "605b01505ba3"))])
  (magnus .
-	 [(0 1 0 1 -4 20261112 937)
+	 [(0 1 0 1 -4 20261204 1115)
 	  ((emacs
 	    (28 1))
 	   (vterm
@@ -50749,8 +50751,8 @@
 	    (3 3 0)))
 	  "Manage multiple AI coding agents" tar
 	  ((:url . "https://github.com/hrishikeshs/magnus")
-	   (:commit . "38c70884b9a4ff6e5ab45f2dfd84335508e077ff")
-	   (:revdesc . "38c70884b9a4")
+	   (:commit . "7c7472ead3b0a8a90ea297578b2bef5eeaeac61f")
+	   (:revdesc . "7c7472ead3b0")
 	   (:keywords "tools" "processes" "convenience")
 	   (:authors
 	    ("Hrishikesh S" . "hrish2006@gmail.com"))
@@ -52437,11 +52439,11 @@
 			    (nil . "VítorSantosvhsoo@proton.me"))
 			   (:maintainer nil . "VítorSantosvhsoo@proton.me"))])
  (mew .
-      [(0 1 0 1 -4 20261130 558)
+      [(0 1 0 1 -4 20261204 709)
        nil "Messaging in the Emacs World" tar
        ((:url . "https://github.com/kazu-yamamoto/Mew")
-	(:commit . "76e4b3b3f8c47f61bbc6218602a51560bd49edc4")
-	(:revdesc . "76e4b3b3f8c4"))])
+	(:commit . "4667781939003a944d662c8b00b13480dd0f41d4")
+	(:revdesc . "466778193900"))])
  (mexican-holidays .
 		   [(0 0 9 1 -4 20210604 1421)
 		    nil "Mexico holidays for Emacs calendar" tar
@@ -54845,13 +54847,13 @@
 		  ("Jakob L. Kreuze" . "zerodaysfordays@sdf.lonestar.org"))
 		 (:maintainer "Jakob L. Kreuze" . "zerodaysfordays@sdf.lonestar.org"))])
  (mysql .
-	[(0 1 0 1 -4 20261202 1233)
+	[(0 1 0 1 -4 20261204 213)
 	 ((emacs
 	   (28 1)))
 	 "Pure Elisp MySQL wire protocol client" tar
 	 ((:url . "https://github.com/LuciusChen/mysql.el")
-	  (:commit . "d33b521e07a7ff8fddd840f99a5d4dc3e5290398")
-	  (:revdesc . "d33b521e07a7")
+	  (:commit . "e4ac48edcfcc0c6c2d125bf5c9b15679b72952d3")
+	  (:revdesc . "e4ac48edcfcc")
 	  (:keywords "comm" "data")
 	  (:authors
 	   ("Lucius Chen" . "chenyh572@gmail.com"))
@@ -57074,7 +57076,7 @@
 		 ("Adrià Garriga-Alonso" . "adria.garriga@gmail.com"))
 		(:maintainer "Adrià Garriga-Alonso" . "adria.garriga@gmail.com"))])
  (oauth2-request .
-		 [(0 1 0 1 -4 20261122 918)
+		 [(0 1 0 1 -4 20261204 200)
 		  ((emacs
 		    (27 1))
 		   (oauth2
@@ -57083,8 +57085,8 @@
 		    (0 3 3)))
 		  "OAuth2 request package interface" tar
 		  ((:url . "https://github.com/conao3/oauth2-request.el")
-		   (:commit . "9b9598534e8ec4264602bc92da15b0adfb01d6e0")
-		   (:revdesc . "9b9598534e8e")
+		   (:commit . "052f93ecaf81438c721b5c53be19564477462722")
+		   (:revdesc . "052f93ecaf81")
 		   (:keywords "convenience")
 		   (:authors
 		    ("Naoya Yamashita" . "conao3@gmail.com"))
@@ -58244,13 +58246,13 @@
 		   (:commit . "f45efb2ebe9942466c1db6abbe2d0e6847b785ea")
 		   (:revdesc . "f45efb2ebe99"))])
  (ocaml-eglot .
-	      [(0 1 0 1 -4 20261127 1142)
+	      [(0 1 0 1 -4 20261204 909)
 	       ((emacs
 		 (29 1)))
 	       "An OCaml companion for Eglot" tar
 	       ((:url . "https://github.com/tarides/ocaml-eglot")
-		(:commit . "85da8cdadd243d1ae74bbb01099bd6e559fc59ce")
-		(:revdesc . "85da8cdadd24")
+		(:commit . "473fb8c252c5452cc590ed582511c8efe9b328c4")
+		(:revdesc . "473fb8c252c5")
 		(:keywords "ocaml" "languages")
 		(:authors
 		 ("Xavier Van de Woestyne" . "xaviervdw@gmail.com"))
@@ -58426,15 +58428,15 @@
 		 ("Julien Danjou" . "julien@danjou.info"))
 		(:maintainer "Julien Danjou" . "julien@danjou.info"))])
  (oj .
-     [(1 0 7 1 -4 20230212 148)
+     [(0 1 0 1 -4 20261204 53)
       ((emacs
 	(26 1))
        (quickrun
 	(2 2)))
-      "Competitive programming tools client for AtCoder, Codeforces" tar
+      "Run online judge tools" tar
       ((:url . "https://github.com/conao3/oj.el")
-       (:commit . "6d586cb108c642bc166c64df113e03193f4d1495")
-       (:revdesc . "6d586cb108c6")
+       (:commit . "6e63d7d3f8c88e6ac4a0f609e8a47337a639f51a")
+       (:revdesc . "6e63d7d3f8c8")
        (:keywords "convenience")
        (:authors
 	("Naoya Yamashita" . "conao3@gmail.com"))
@@ -60192,7 +60194,7 @@
 	      ("Raimon Grau" . "raimonster@gmail.com"))
 	     (:maintainer "Raimon Grau" . "raimonster@gmail.com"))])
  (org-generate .
-	       [(0 1 0 1 -4 20260516 826)
+	       [(0 1 0 1 -4 20261204 313)
 		((emacs
 		  (26 1))
 		 (org
@@ -60201,8 +60203,8 @@
 		  (0 23)))
 		"Generate template files/folders from org document" tar
 		((:url . "https://github.com/conao3/org-generate.el")
-		 (:commit . "e77b9cc063fdc035110ac2feea0799316e7e5339")
-		 (:revdesc . "e77b9cc063fd")
+		 (:commit . "d61ec003271552ac5f5613454168da3b4c90c7df")
+		 (:revdesc . "d61ec0032715")
 		 (:keywords "convenience")
 		 (:authors
 		  ("Naoya Yamashita" . "conao3@gmail.com"))
@@ -64617,15 +64619,15 @@
 	    (:revdesc . "71d7cee73654")
 	    (:keywords "outlines" "hypermedia"))])
  (ox-zenn .
-	  [(0 1 0 1 -4 20261122 1019)
+	  [(0 1 0 1 -4 20261204 314)
 	   ((emacs
 	     (29 1))
 	    (org
 	     (9 0)))
-	   "Zenn flavored markdown backend for org export engine" tar
+	   "Export Org files to Zenn Markdown" tar
 	   ((:url . "https://github.com/conao3/ox-zenn.el")
-	    (:commit . "c7b86271c35fbdc78e563f492e8d538f28d1c4a3")
-	    (:revdesc . "c7b86271c35f")
+	    (:commit . "978771297704d980e6e522e8913cb436ddabd450")
+	    (:revdesc . "978771297704")
 	    (:keywords "convenience")
 	    (:authors
 	     ("Naoya Yamashita" . "conao3@gmail.com"))
@@ -68313,13 +68315,13 @@
 		    (:revdesc . "19d3e924407f")
 		    (:keywords "projects" "drawer"))])
  (ppp .
-      [(0 1 0 1 -4 20261122 945)
+      [(0 1 0 1 -4 20261204 327)
        ((emacs
 	 (25 1)))
        "Extended pretty printer for Emacs Lisp" tar
        ((:url . "https://github.com/conao3/ppp.el")
-	(:commit . "cf1df66a55cfa7f6b3bc6a90ca66fd7c38c4090b")
-	(:revdesc . "cf1df66a55cf")
+	(:commit . "a3c9cb430b58901fb6931478e0373a4c53876615")
+	(:revdesc . "a3c9cb430b58")
 	(:keywords "tools")
 	(:authors
 	 ("Naoya Yamashita" . "conao3@gmail.com"))
@@ -74568,13 +74570,13 @@
 	     ("Ian Eure" . "ian.eure@gmail.com"))
 	    (:maintainer "Ian Eure" . "ian.eure@gmail.com"))])
  (scratch-comment .
-		  [(0 1 0 1 -4 20261122 926)
+		  [(0 1 0 1 -4 20261204 156)
 		   ((emacs
 		     (26 1)))
-		   "Insert Elisp result as comment in scratch buffer" tar
+		   "Comment on Elisp results" tar
 		   ((:url . "https://github.com/conao3/scratch-comment.el")
-		    (:commit . "1e5b6e8b1ce3b7771c14ea996332172f294b68b3")
-		    (:revdesc . "1e5b6e8b1ce3")
+		    (:commit . "d64b1979e004f98e42bb9173f53152e7e76901f9")
+		    (:revdesc . "d64b1979e004")
 		    (:keywords "convenience")
 		    (:authors
 		     ("Naoya Yamashita" . "conao3@gmail.com"))
@@ -75113,7 +75115,7 @@
 	  ("MORIOKA Tomohiko" . "tomo@m17n.org"))
 	 (:maintainer "MORIOKA Tomohiko" . "tomo@m17n.org"))])
  (seml-mode .
-	    [(0 1 0 1 -4 20261122 923)
+	    [(0 1 0 1 -4 20261204 139)
 	     ((emacs
 	       (27 1))
 	      (impatient-mode
@@ -75122,10 +75124,10 @@
 	       (1 59))
 	      (web-mode
 	       (17 3 20)))
-	     "Major-mode for SEML, S-Expression Markup Language, file" tar
+	     "Edit S-expression markup" tar
 	     ((:url . "https://github.com/conao3/seml-mode.el")
-	      (:commit . "eade9c60a87198863aa954f58da0d3090d2eabdc")
-	      (:revdesc . "eade9c60a871")
+	      (:commit . "55dfb96b57ef93d9e237948c3513397d0dd98b40")
+	      (:revdesc . "55dfb96b57ef")
 	      (:keywords "lisp" "html")
 	      (:authors
 	       ("Naoya Yamashita" . "conao3@gmail.com"))
@@ -76799,7 +76801,7 @@
 	("Chunyang Xu" . "mail@xuchunyang.me"))
        (:maintainer "Chunyang Xu" . "mail@xuchunyang.me"))])
  (slack .
-	[(0 1 0 1 -4 20261130 2000)
+	[(0 1 0 1 -4 20261204 125)
 	 ((websocket
 	   (1 12))
 	  (request
@@ -76820,8 +76822,8 @@
 	   (0 3)))
 	 "Slack client" tar
 	 ((:url . "https://github.com/emacs-slack/emacs-slack")
-	  (:commit . "42a570e67c2e10fd1f0e0ef57eb264b2230ac74b")
-	  (:revdesc . "42a570e67c2e")
+	  (:commit . "9df5a3b245eb7c41a23bbda172022676a6aeff8b")
+	  (:revdesc . "9df5a3b245eb")
 	  (:keywords "tools")
 	  (:authors
 	   ("yuya.minami" . "yuya.minami@yuyaminami-no-MacBook-Pro.local"))
@@ -83335,15 +83337,15 @@
 	       ("Jonas Bernoulli" . "emacs.transient@jonas.bernoulli.dev"))
 	      (:maintainer "Jonas Bernoulli" . "emacs.transient@jonas.bernoulli.dev"))])
  (transient-dwim .
-		 [(0 1 0 1 -4 20261122 910)
+		 [(0 1 0 1 -4 20261204 102)
 		  ((emacs
 		    (28 1))
 		   (transient
 		    (0 13 8)))
 		  "Useful preset transient commands" tar
 		  ((:url . "https://github.com/conao3/transient-dwim.el")
-		   (:commit . "015cb4ea4d9f8b25878347408fd70798348be97b")
-		   (:revdesc . "015cb4ea4d9f")
+		   (:commit . "48d0b1de4bcd3ef0e89bb918bc4de0f062e7a017")
+		   (:revdesc . "48d0b1de4bcd")
 		   (:keywords "tools")
 		   (:authors
 		    ("Naoya Yamashita" . "conao3@gmail.com"))
