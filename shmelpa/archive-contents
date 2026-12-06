@@ -1414,7 +1414,7 @@
 		   ("Matthew Carter" . "m@ahungry.com"))
 		  (:maintainer "Matthew Carter" . "m@ahungry.com"))])
  (ai-code .
-	  [(0 1 0 1 -4 20261205 1734)
+	  [(0 1 0 1 -4 20261205 2113)
 	   ((emacs
 	     (29 1))
 	    (transient
@@ -1423,8 +1423,8 @@
 	     (2 1 0)))
 	   "Unified interface for AI coding backends such as Codex CLI, Pi, Antigravity CLI, Claude Code, etc" tar
 	   ((:url . "https://github.com/tninja/ai-code-interface.el")
-	    (:commit . "7896a50e2cc81a572bdfefa6565f3d669a35c8f0")
-	    (:revdesc . "7896a50e2cc8")
+	    (:commit . "83fe6da9c45f877685c3546dbef8117993562123")
+	    (:revdesc . "83fe6da9c45f")
 	    (:authors
 	     ("Kang Tu" . "tninja@gmail.com"))
 	    (:maintainers
@@ -4801,13 +4801,13 @@
 		 ("Alon Tzarafi" . "alontzarafi@gmail.com"))
 		(:maintainer "Alon Tzarafi" . "alontzarafi@gmail.com"))])
  (bazel .
-	[(0 1 0 1 -4 20261205 1714)
+	[(0 1 0 1 -4 20261206 129)
 	 ((emacs
 	   (30 1)))
 	 "Bazel support for Emacs" tar
 	 ((:url . "https://github.com/bazel-contrib/bazel.el")
-	  (:commit . "ffa9f4b362ee0fe8cf32f63eb89f83e1027c0029")
-	  (:revdesc . "ffa9f4b362ee")
+	  (:commit . "93b5c4bad8499bd3900f2f9ce812b0324657c0db")
+	  (:revdesc . "93b5c4bad849")
 	  (:keywords "build tools" "languages"))])
  (bbcode-mode .
 	      [(2 3 0 1 -4 20231215 1539)
@@ -19599,19 +19599,20 @@
 	 ("Eric Dallo" . "ercdll1337@gmail.com"))
 	(:maintainer "Eric Dallo" . "ercdll1337@gmail.com"))])
  (ecb .
-      [(0 1 0 1 -4 20261205 1730)
+      [(0 1 0 1 -4 20261206 203)
        nil "A code browser for Emacs" tar
        ((:url . "https://github.com/ecb-org/ecb")
-	(:commit . "465b4bdbe6a4ce76efbb31876c53b73dcdf98812")
-	(:revdesc . "465b4bdbe6a4")
+	(:commit . "f1a8527a1c7ab48852703a51822e0c8c73a66781")
+	(:revdesc . "f1a8527a1c7a")
 	(:keywords "browser" "code" "programming" "tools")
 	(:authors
 	 ("Jesper Nordenberg" . "mayhem@home.se")
 	 ("Klaus Berndl" . "klaus.berndl@sdm.de")
-	 ("Kevin A. Burton" . "burton@openprivacy.org"))
+	 ("Kevin A. Burton" . "burton@openprivacy.org")
+	 ("Ryan Ware" . "ware@opensourceware.me"))
 	(:maintainers
-	 ("Klaus Berndl" . "klaus.berndl@sdm.de"))
-	(:maintainer "Klaus Berndl" . "klaus.berndl@sdm.de"))])
+	 ("Ryan Ware" . "ware@opensourceware.me"))
+	(:maintainer "Ryan Ware" . "ware@opensourceware.me"))])
  (echo-bar .
 	   [(0 1 0 1 -4 20261024 237)
 	    nil "Turn the echo area into a custom status bar" tar
@@ -20268,7 +20269,7 @@
 			     ("Michael Olson" . "mwolson@gnu.org"))
 			    (:maintainer "Michael Olson" . "mwolson@gnu.org"))])
  (eglotx .
-	 [(0 1 0 1 -4 20261031 203)
+	 [(0 1 0 1 -4 20261206 154)
 	  ((emacs
 	    (29 1))
 	   (eglot
@@ -20277,8 +20278,8 @@
 	    (1 0 29)))
 	  "Native LSP multiplexer for Eglot" tar
 	  ((:url . "https://github.com/cxa/eglotx")
-	   (:commit . "1c4dc8a5dad33b001c4474878b5eaa011e79451e")
-	   (:revdesc . "1c4dc8a5dad3")
+	   (:commit . "9431b491916b8fe068962d10930a515a86fd4049")
+	   (:revdesc . "9431b491916b")
 	   (:keywords "tools" "languages")
 	   (:authors
 	    ("CHEN Xian'an" . "xianan.chen@gmail.com"))
@@ -25232,13 +25233,13 @@
 		      (:revdesc . "3221d2c3b304")
 		      (:keywords "convenience"))])
  (evil-matchit .
-	       [(0 1 0 1 -4 20261205 1234)
+	       [(0 1 0 1 -4 20261206 121)
 		((emacs
 		  (28 1)))
 		"Vim matchit ported to Evil" tar
 		((:url . "https://github.com/redguardtoo/evil-matchit")
-		 (:commit . "d88ee98e5e609daa37fa68ed9c1ffd3a5abb8f2f")
-		 (:revdesc . "d88ee98e5e60")
+		 (:commit . "9b5218f3ec7f3387ecbc975384e99626b7583688")
+		 (:revdesc . "9b5218f3ec7f")
 		 (:keywords "matchit" "vim" "evil")
 		 (:authors
 		  ("Chen Bin" . "chenbin.sh@gmail.com"))
@@ -27134,7 +27135,7 @@
 	     (:revdesc . "71667a819e46")
 	     (:keywords "convenience" "files"))])
  (filetree .
-	   [(0 1 0 1 -4 20241229 1923)
+	   [(0 1 0 1 -4 20261205 1932)
 	    ((dash
 	      (2 12 0))
 	     (helm
@@ -27145,8 +27146,8 @@
 	      (0 4 0)))
 	    "File tree view/manipulatation package" tar
 	    ((:url . "https://github.com/knpatel401/filetree")
-	     (:commit . "dfdddc02a65b7af747f053593a9c9c2db73c45a5")
-	     (:revdesc . "dfdddc02a65b")
+	     (:commit . "5f39126c6d2949d68c10fbc07a7a3afd21a0ad34")
+	     (:revdesc . "5f39126c6d29")
 	     (:authors
 	      ("Ketan Patel" . "knpatel401@gmail.com"))
 	     (:maintainers
@@ -52967,13 +52968,13 @@
 		("Mariusz Klochowicz" . "mariusz@klochowicz.com"))
 	       (:maintainer "Mariusz Klochowicz" . "mariusz@klochowicz.com"))])
  (mistty .
-	 [(0 1 0 1 -4 20261202 909)
+	 [(0 1 0 1 -4 20261205 2119)
 	  ((emacs
 	    (29 1)))
 	  "Shell/Comint alternative based on term.el" tar
 	  ((:url . "https://github.com/szermatt/mistty")
-	   (:commit . "40cfbaf942bf7f8ae98771cd78093e187d5adff0")
-	   (:revdesc . "40cfbaf942bf")
+	   (:commit . "2f1f25d716867642f1a7a17d73ac59f70fc6ff6e")
+	   (:revdesc . "2f1f25d71686")
 	   (:keywords "convenience" "unix")
 	   (:authors
 	    ("Stephane Zermatten" . "szermatt@gmx.net"))
@@ -62600,15 +62601,17 @@
 		   ("Ilya Chernyshov" . "ichernyshovvv@gmail.com"))
 		  (:maintainer "Ilya Chernyshov" . "ichernyshovvv@gmail.com"))])
  (org-timegrid .
-	       [(0 1 0 1 -4 20261205 1736)
+	       [(0 1 0 1 -4 20261205 1934)
 		((emacs
 		  (29 1))
 		 (org
-		  (9 6)))
+		  (9 6))
+		 (transient
+		  (0 7 0)))
 		"SVG week calendar with mouse and keyboard editing" tar
 		((:url . "https://github.com/Gleek/org-timegrid")
-		 (:commit . "572b91eae6e620252ea3f29a95f5686620acf7a2")
-		 (:revdesc . "572b91eae6e6")
+		 (:commit . "8901d9f7e6241bafb9aa2ee70e22d82f4e7f856c")
+		 (:revdesc . "8901d9f7e624")
 		 (:keywords "calendar" "outlines" "convenience")
 		 (:authors
 		  ("Umar Ahmad" . "Gleek@users.noreply.github.com"))
@@ -63145,13 +63148,13 @@
 	     ("Kelvin Hu" . "iniDOTkelvinATgmailDOTcom"))
 	    (:maintainer "Feng Shu" . "tumashuAT163.com"))])
  (organic-green-theme .
-		      [(0 1 0 1 -4 20261125 1401)
+		      [(0 1 0 1 -4 20261205 1923)
 		       ((emacs
 			 (24 1)))
 		       "Light green color theme" tar
 		       ((:url . "https://github.com/kostafey/organic-green-theme")
-			(:commit . "72846fb18b81f89ae28dc652834503feb5cd7505")
-			(:revdesc . "72846fb18b81")
+			(:commit . "240421296611b53ceb4f7b3a4cb2228263a8d096")
+			(:revdesc . "240421296611")
 			(:keywords "faces")
 			(:authors
 			 ("Kostafey" . "kostafey@gmail.com"))
