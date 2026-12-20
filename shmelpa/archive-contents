@@ -39526,6 +39526,22 @@
 	 (:maintainers
 	  ("Ono Hiroko" . "azazabc123@gmail.com"))
 	 (:maintainer "Ono Hiroko" . "azazabc123@gmail.com"))])
+ (hey .
+      [(0 1 0 1 -4 20261217 1219)
+       ((emacs
+	 (28 2))
+	(markdown-mode
+	 (2 8)))
+       "Read HEY mail through the official CLI" tar
+       ((:url . "https://github.com/codingquark/hey.el")
+	(:commit . "b288e277160a80fc85e19aa65780cbd48890fb56")
+	(:revdesc . "b288e277160a")
+	(:keywords "mail" "comm")
+	(:authors
+	 ("Dhavan Vaidya" . "456712+codingquark@users.noreply.github.com"))
+	(:maintainers
+	 ("Dhavan Vaidya" . "456712+codingquark@users.noreply.github.com"))
+	(:maintainer "Dhavan Vaidya" . "456712+codingquark@users.noreply.github.com"))])
  (hfst-mode .
 	    [(0 3 0 1 -4 20160708 1202)
 	     nil "Major mode for editing HFST files" tar
@@ -51616,6 +51632,20 @@
 		     (:maintainers
 		      ("Enrico Flor" . "enrico@eflor.net"))
 		     (:maintainer "Enrico Flor" . "enrico@eflor.net"))])
+ (mathjax-preview .
+		  [(0 1 0 1 -4 20261215 1039)
+		   ((emacs
+		     (31 1)))
+		   "Render MathJax expressions to SVG" tar
+		   ((:url . "https://github.com/ntalbs/mathjax-preview")
+		    (:commit . "1d0efa6b41a437232dc73c8b6d4bce0d959b3a4b")
+		    (:revdesc . "1d0efa6b41a4")
+		    (:keywords "tex" "mathjax" "latex" "preview")
+		    (:authors
+		     ("ntalbs" . "ntalbsen@gmail.com"))
+		    (:maintainers
+		     ("ntalbs" . "ntalbsen@gmail.com"))
+		    (:maintainer "ntalbs" . "ntalbsen@gmail.com"))])
  (mathprog-ts-mode .
 		   [(0 1 0 1 -4 20260225 1548)
 		    ((emacs
@@ -51868,6 +51898,20 @@
 	   (:maintainers
 	    ("Charles Y. Choi" . "kickingvegas@gmail.com"))
 	   (:maintainer "Charles Y. Choi" . "kickingvegas@gmail.com"))])
+ (mdview .
+	 [(0 1 0 1 -4 20261213 1715)
+	  ((emacs
+	    (29 1)))
+	  "Render Markdown in the style of Frogmouth" tar
+	  ((:url . "https://github.com/vzaliva/mdview")
+	   (:commit . "96da4f9e720f1646a316441d5bdea5d82e764918")
+	   (:revdesc . "96da4f9e720f")
+	   (:keywords "text" "docs" "markdown")
+	   (:authors
+	    ("Vadim Zaliva" . "@vzaliva"))
+	   (:maintainers
+	    ("Vadim Zaliva" . "@vzaliva"))
+	   (:maintainer "Vadim Zaliva" . "@vzaliva"))])
  (media-progress .
 		 [(0 1 0 1 -4 20250511 1045)
 		  ((emacs
@@ -56893,13 +56937,13 @@
 	   ("Martijn Terpstra" . "bigmartijn@gmail.com"))
 	  (:maintainer "Martijn Terpstra" . "bigmartijn@gmail.com"))])
  (nucleo-completion .
-		    [(0 1 0 1 -4 20261217 1533)
+		    [(0 1 0 1 -4 20261220 1352)
 		     ((emacs
 		       (29 1)))
 		     "Nucleo-backed completion style" tar
 		     ((:url . "https://github.com/kn66/nucleo-completion.el")
-		      (:commit . "0e392aacce88f74b6e4eb217e72c8cfc923564c2")
-		      (:revdesc . "0e392aacce88")
+		      (:commit . "902a1f10d27fbbd75d3198b4a110d5a959387e8e")
+		      (:revdesc . "902a1f10d27f")
 		      (:keywords "matching" "convenience")
 		      (:authors
 		       ("Nobu" . "https://github.com/kn66"))
@@ -58444,15 +58488,15 @@
 	       ("Aaron Bieber" . "aaron@aaronbieber.com"))
 	      (:maintainer "Aaron Bieber" . "aaron@aaronbieber.com"))])
  (oer-reveal .
-	     [(0 1 0 1 -4 20261217 1058)
+	     [(0 1 0 1 -4 20261220 1532)
 	      ((emacs
 		(24 4))
 	       (org-re-reveal
 		(3 39 0)))
 	      "OER with reveal.js, plugins, and org-re-reveal" tar
 	      ((:url . "https://gitlab.com/oer/oer-reveal")
-	       (:commit . "6e981fc31662c63c261e3762f385bc3e59ba87d5")
-	       (:revdesc . "6e981fc31662")
+	       (:commit . "8902ff577a05adf35f6e275d48adc1b131f3460f")
+	       (:revdesc . "8902ff577a05")
 	       (:keywords "hypermedia" "tools" "slideshow" "presentation" "oer"))])
  (offlineimap .
 	      [(0 1 0 1 -4 20150916 1158)
@@ -59429,6 +59473,20 @@
 		       (:maintainers
 			("Jonathan Arkell" . "jonnay@jonnay.net"))
 		       (:maintainer "Jonathan Arkell" . "jonnay@jonnay.net"))])
+ (org-better-agenda .
+		    [(0 1 0 1 -4 20261217 811)
+		     ((emacs
+		       (28 1)))
+		     "Custom org-agenda view" tar
+		     ((:url . "https://github.com/Jovlang/org-better-agenda")
+		      (:commit . "74e60db21001493a6a0c3ab3fdbbf6e21f809bb2")
+		      (:revdesc . "74e60db21001")
+		      (:keywords "outlines" "calendar")
+		      (:authors
+		       ("Jovlang" . "code@jovlang.net"))
+		      (:maintainers
+		       ("Jovlang" . "code@jovlang.net"))
+		      (:maintainer "Jovlang" . "code@jovlang.net"))])
  (org-board .
 	    [(1138 1 -4 20230408 1041)
 	     nil "Bookmarking and web archival system for Org mode" tar
@@ -85470,13 +85528,13 @@
 	    ("Taiki SUGAWARA" . "buzz.taiki@gmail.com"))
 	   (:maintainer "Taiki SUGAWARA" . "buzz.taiki@gmail.com"))])
  (ursa-ts-mode .
-	       [(1 3 12 1 -4 20261219 1838)
+	       [(1 3 13 1 -4 20261220 1343)
 		((emacs
 		  (29 1)))
 		"Major mode for Ursa, using tree-sitter" tar
 		((:url . "https://github.com/ursalang/ursa-ts-mode")
-		 (:commit . "3f16af1c6e25a0d5d195b3a5b480b7b50cd11478")
-		 (:revdesc . "3f16af1c6e25")
+		 (:commit . "9b49676c33c3492424f966945090df4d9a3738c6")
+		 (:revdesc . "9b49676c33c3")
 		 (:keywords "ursalang" "languages" "tree-sitter")
 		 (:authors
 		  ("Reuben Thomas" . "rrt@sc3d.org"))
