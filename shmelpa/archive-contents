@@ -1414,7 +1414,7 @@
 		   ("Matthew Carter" . "m@ahungry.com"))
 		  (:maintainer "Matthew Carter" . "m@ahungry.com"))])
  (ai-code .
-	  [(0 1 0 1 -4 20261221 146)
+	  [(0 1 0 1 -4 20261221 538)
 	   ((emacs
 	     (29 1))
 	    (transient
@@ -1423,8 +1423,8 @@
 	     (2 1 0)))
 	   "Unified interface for AI coding backends such as Codex CLI, Pi, Antigravity CLI, Claude Code, etc" tar
 	   ((:url . "https://github.com/tninja/ai-code-interface.el")
-	    (:commit . "360656aeac86aba46e553b221ce0b78cebd6ac18")
-	    (:revdesc . "360656aeac86")
+	    (:commit . "e2d273249046d9281716c153abc25143877b515e")
+	    (:revdesc . "e2d273249046")
 	    (:authors
 	     ("Kang Tu" . "tninja@gmail.com"))
 	    (:maintainers
@@ -5950,7 +5950,7 @@
 	  ("Sergio Pastor Pérez" . "sergio.pastorperez@gmail.com"))
 	 (:maintainer "Sergio Pastor Pérez" . "sergio.pastorperez@gmail.com"))])
  (bluesky .
-	  [(0 1 0 1 -4 20261218 2048)
+	  [(0 1 0 1 -4 20261221 427)
 	   ((emacs
 	     (30 1))
 	    (plz
@@ -5961,8 +5961,8 @@
 	     (1 0 0)))
 	   "A Bluesky client" tar
 	   ((:url . "https://github.com/ahyatt/emacs-bluesky")
-	    (:commit . "e4086bf8cf1934ea65decd0219fea28e12fe1316")
-	    (:revdesc . "e4086bf8cf19")
+	    (:commit . "bb5c2dfd014a93678f6a76ede3436a978fc392ba")
+	    (:revdesc . "bb5c2dfd014a")
 	    (:keywords "outlines" "hypermedia")
 	    (:authors
 	     ("Andrew Hyatt" . "ahyatt@gmail.com"))
@@ -25393,19 +25393,14 @@
 	      ("Peter Conrad" . "p.conrad@proton.me"))
 	     (:maintainer "Peter Conrad" . "p.conrad@proton.me"))])
  (evil-nerd-commenter .
-		      [(0 1 0 1 -4 20260507 414)
+		      [(0 1 0 1 -4 20261221 431)
 		       ((emacs
-			 (26 1)))
+			 (29 1)))
 		       "Comment/uncomment lines efficiently. Like Nerd Commenter in Vim" tar
 		       ((:url . "https://github.com/redguardtoo/evil-nerd-commenter")
-			(:commit . "db5ee61a6e75db074b7d20e9dcb68e0b94b4edc7")
-			(:revdesc . "db5ee61a6e75")
-			(:keywords "convenience" "evil")
-			(:authors
-			 ("Chen Bin" . "chenbin.sh@gmail.com"))
-			(:maintainers
-			 ("Chen Bin" . "chenbin.sh@gmail.com"))
-			(:maintainer "Chen Bin" . "chenbin.sh@gmail.com"))])
+			(:commit . "b57b7e8d8548095231397b30e9aaac22d8c65d93")
+			(:revdesc . "b57b7e8d8548")
+			(:keywords "convenience" "evil"))])
  (evil-nl-break-undo .
 		     [(0 1 0 1 -4 20240921 953)
 		      ((evil
@@ -27016,6 +27011,20 @@
 	     (:maintainers
 	      ("Rashawn Zhang" . "namy.19@gmail.com"))
 	     (:maintainer "Rashawn Zhang" . "namy.19@gmail.com"))])
+ (fd-fairy .
+	   [(0 1 0 1 -4 20261221 643)
+	    ((emacs
+	      (28 2)))
+	    "AF_UNIX processes with SCM_RIGHTS fd passing" tar
+	    ((:url . "https://git.gay/agnes-li/fd-fairy")
+	     (:commit . "6fe14f9b87a687e213abe73b9e9b8322fc82f6e9")
+	     (:revdesc . "6fe14f9b87a6")
+	     (:keywords "processes" "comm")
+	     (:authors
+	      ("Agnes" . "agnes.li@mf.me"))
+	     (:maintainers
+	      ("Agnes" . "agnes.li@mf.me"))
+	     (:maintainer "Agnes" . "agnes.li@mf.me"))])
  (feature-mode .
 	       [(0 1 0 1 -4 20251015 2134)
 		((emacs
@@ -27495,15 +27504,15 @@
 		 ("Schuyler Eldridge" . "schuyler.eldridge@ibm.com"))
 		(:maintainer "Schuyler Eldridge" . "schuyler.eldridge@ibm.com"))])
  (firstly-search .
-		 [(0 1 0 1 -4 20261217 1358)
+		 [(0 1 0 1 -4 20261221 524)
 		  ((emacs
 		    (29 1))
 		   (compat
 		    (31 1)))
 		  "Search with any key: Dired, Package, Buffer menu modes" tar
 		  ((:url . "https://codeberg.org/Anoncheg/firstly-search")
-		   (:commit . "ed18c3a9c326faebace94b98aeb5595c8ce2d9bc")
-		   (:revdesc . "ed18c3a9c326")
+		   (:commit . "d8a07f0103ccc9c66124e22ef189a5b92c63af51")
+		   (:revdesc . "d8a07f0103cc")
 		   (:keywords "matching" "convenience")
 		   (:authors
 		    (nil . "github.com/Anoncheg1,codeberg.org/Anoncheg"))
@@ -31113,7 +31122,7 @@
 		  ("Matúš Goljer" . "matus.goljer@gmail.com"))
 		 (:maintainer "Matúš Goljer" . "matus.goljer@gmail.com"))])
  (fontsloth .
-	    [(0 1 0 1 -4 20261217 2139)
+	    [(0 1 0 1 -4 20261220 1110)
 	     ((async
 	       (1 9 7))
 	      (f
@@ -31126,8 +31135,8 @@
 	       (28 1)))
 	     "Elisp otf/ttf font loader/renderer" tar
 	     ((:url . "https://github.com/jollm/fontsloth")
-	      (:commit . "1eb1852489a5bf9d70e6e53baf1c218ff9862a73")
-	      (:revdesc . "1eb1852489a5")
+	      (:commit . "ce04953bc1d99e6752fea6b14b65ecc78e839613")
+	      (:revdesc . "ce04953bc1d9")
 	      (:keywords "data" "font" "rasterization" "ttf" "otf")
 	      (:authors
 	       ("Jo Gay" . "jo.gay@mailfence.com"))
@@ -35147,7 +35156,7 @@
 	   ("Anton Hibl" . "antonhibl11@gmail.com"))
 	  (:maintainer "Anton Hibl" . "antonhibl11@gmail.com"))])
  (gptel .
-	[(0 1 0 1 -4 20261219 432)
+	[(0 1 0 1 -4 20261221 453)
 	 ((emacs
 	   (27 1))
 	  (transient
@@ -35156,8 +35165,8 @@
 	   (30 1 0 0)))
 	 "Interact with ChatGPT or other LLMs" tar
 	 ((:url . "https://github.com/karthink/gptel")
-	  (:commit . "f2e817c46d69a940bc4ad04e2da9898df3d14d24")
-	  (:revdesc . "f2e817c46d69")
+	  (:commit . "c40d110ea58ad41800e20fec1e01f02e57fbf538")
+	  (:revdesc . "c40d110ea58a")
 	  (:keywords "convenience" "tools")
 	  (:authors
 	   ("Karthik Chikmagalur" . "karthik.chikmagalur@gmail.com"))
@@ -36019,13 +36028,13 @@
 	   ("Dionisis Spiliopoulos" . "dennisspiliopoylos@gmail.com"))
 	  (:maintainer "Dionisis Spiliopoulos" . "dennisspiliopoylos@gmail.com"))])
  (guava-themes .
-	       [(0 1 0 1 -4 20261218 1959)
+	       [(0 1 0 1 -4 20261221 507)
 		((emacs
 		  (24 4)))
 		"A pack of plant-inspired themes" tar
 		((:url . "https://github.com/bormoge/guava-themes")
-		 (:commit . "ae90cd83720c65d6acdc41d6a73eb550d69cf138")
-		 (:revdesc . "ae90cd83720c")
+		 (:commit . "93a3dec3f0be9785c55e912bf068652628943723")
+		 (:revdesc . "93a3dec3f0be")
 		 (:keywords "themes" "faces" "color")
 		 (:authors
 		  ("Geralld Borbón" . "geralldborbon@gmail.com"))
@@ -44378,13 +44387,13 @@
 	  ("Mario Rodas" . "marsam@users.noreply.github.com"))
 	 (:maintainer "Mario Rodas" . "marsam@users.noreply.github.com"))])
  (jit-lock-stealth-progress .
-			    [(0 1 1 -4 20240616 2345)
+			    [(0 1 0 1 -4 20260108 1353)
 			     ((emacs
 			       (29 1)))
 			     "JIT lock stealth mode-line progress" tar
 			     ((:url . "https://codeberg.org/ideasman42/emacs-jit-lock-stealth-progress")
-			      (:commit . "caf256543cfe5404333f5cf914a478d14b2ec102")
-			      (:revdesc . "caf256543cfe")
+			      (:commit . "a73b06883aaf5a4ab16344520e1382ad185365f3")
+			      (:revdesc . "a73b06883aaf")
 			      (:authors
 			       ("Campbell Barton" . "ideasman42@gmail.com"))
 			      (:maintainers
@@ -50199,15 +50208,15 @@
 			 ("bbw9n" . "bbw9nio@gmail.com"))
 			(:maintainer "bbw9n" . "bbw9nio@gmail.com"))])
  (magit-commit-mark .
-		    [(0 1 0 1 -4 20261025 417)
+		    [(0 1 0 1 -4 20261025 430)
 		     ((emacs
 		       (29 1))
 		      (magit
 		       (3 3 0)))
 		     "Support marking commits as read" tar
 		     ((:url . "https://codeberg.org/ideasman42/emacs-magit-commit-mark")
-		      (:commit . "c45a5772fdec028dba914ed92e7b4c4ba7ecc6c5")
-		      (:revdesc . "c45a5772fdec")
+		      (:commit . "80c5c0413aa8f94563a19409743eca4dcf78b48c")
+		      (:revdesc . "80c5c0413aa8")
 		      (:authors
 		       ("Campbell Barton" . "ideasman42@gmail.com"))
 		      (:maintainers
@@ -51293,13 +51302,13 @@
 		      ("Daniel Vianna" . "dmlvianna@gmail.com"))
 		     (:maintainer "Daniel Vianna" . "dmlvianna@gmail.com"))])
  (markdown-mode .
-		[(0 1 0 1 -4 20261125 945)
+		[(0 1 0 1 -4 20261221 345)
 		 ((emacs
 		   (28 1)))
 		 "Major mode for Markdown-formatted text" tar
 		 ((:url . "https://jblevins.org/projects/markdown-mode/")
-		  (:commit . "6a3ba88f18e0b3d4a736e2490d795a9b03967d85")
-		  (:revdesc . "6a3ba88f18e0")
+		  (:commit . "7cecdebb7226e65c0f41b4383f51e4c920b82b35")
+		  (:revdesc . "7cecdebb7226")
 		  (:keywords "markdown" "github flavored markdown" "itex")
 		  (:authors
 		   ("Jason R. Blevins" . "jblevins@xbeta.org"))
@@ -52173,6 +52182,24 @@
 	 (:commit . "ab5925393aa8cc60f4633cef1ac746ee588b73da")
 	 (:revdesc . "ab5925393aa8")
 	 (:keywords "convenience" "modal-editing"))])
+ (meow-ghostel .
+	       [(0 1 0 1 -4 20261213 2217)
+		((emacs
+		  (28 1))
+		 (meow
+		  (1 5 0))
+		 (ghostel
+		  (0 64 0)))
+		"Meow integration for ghostel" tar
+		((:url . "https://github.com/dakra/meow-ghostel")
+		 (:commit . "4112e6839c0044b2cfedbc81e1ca1693c4c4f255")
+		 (:revdesc . "4112e6839c00")
+		 (:keywords "convenience" "terminals")
+		 (:authors
+		  ("Daniel Kraus" . "daniel@kraus.my"))
+		 (:maintainers
+		  ("Daniel Kraus" . "daniel@kraus.my"))
+		 (:maintainer "Daniel Kraus" . "daniel@kraus.my"))])
  (meow-tree-sitter .
 		   [(0 1 0 1 -4 20251214 323)
 		    ((emacs
@@ -62234,13 +62261,13 @@
 	      ("stardiviner" . "numbchild@gmail.com"))
 	     (:maintainer "stardiviner" . "numbchild@gmail.com"))])
  (org-semantic .
-	       [(0 1 0 1 -4 20261022 727)
+	       [(0 1 0 1 -4 20261221 811)
 		((emacs
 		  (29 1)))
 		"Search org notes by meaning, or by word" tar
 		((:url . "https://github.com/alberti42/org-semantic")
-		 (:commit . "4ae55e17051401c5e3d3db03c72ec8e8d95e8a38")
-		 (:revdesc . "4ae55e170514")
+		 (:commit . "ca5d0afb4321f7f8fd134bece5ee1ae9812b5146")
+		 (:revdesc . "ca5d0afb4321")
 		 (:keywords "outlines" "matching" "convenience")
 		 (:authors
 		  ("Andrea Alberti" . "a.alberti82@gmail.com"))
