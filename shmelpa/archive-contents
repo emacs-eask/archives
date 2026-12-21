@@ -1209,13 +1209,13 @@
 	 ("Bas Alberts" . "bas@anti.computer"))
 	(:maintainer "Bas Alberts" . "bas@anti.computer"))])
  (agenix .
-	 [(0 1 0 1 -4 20250209 551)
+	 [(0 1 0 1 -4 20261220 2336)
 	  ((emacs
 	    (27 1)))
 	  "Decrypt and encrypt agenix secrets" tar
 	  ((:url . "https://github.com/t4ccer/agenix.el")
-	   (:commit . "36ad60f0b7f2a12b730c6f568fcfd4daf2581158")
-	   (:revdesc . "36ad60f0b7f2")
+	   (:commit . "fd1b148366cc4264b933be96a9ceb18bff0a498d")
+	   (:revdesc . "fd1b148366cc")
 	   (:authors
 	    ("Tomasz Maciosowski" . "t4ccer@gmail.com"))
 	   (:maintainers
@@ -1414,7 +1414,7 @@
 		   ("Matthew Carter" . "m@ahungry.com"))
 		  (:maintainer "Matthew Carter" . "m@ahungry.com"))])
  (ai-code .
-	  [(0 1 0 1 -4 20261220 1704)
+	  [(0 1 0 1 -4 20261221 146)
 	   ((emacs
 	     (29 1))
 	    (transient
@@ -1423,8 +1423,8 @@
 	     (2 1 0)))
 	   "Unified interface for AI coding backends such as Codex CLI, Pi, Antigravity CLI, Claude Code, etc" tar
 	   ((:url . "https://github.com/tninja/ai-code-interface.el")
-	    (:commit . "4997b5e8a3b3f73cff2946d8147feb3bc780f5c9")
-	    (:revdesc . "4997b5e8a3b3")
+	    (:commit . "360656aeac86aba46e553b221ce0b78cebd6ac18")
+	    (:revdesc . "360656aeac86")
 	    (:authors
 	     ("Kang Tu" . "tninja@gmail.com"))
 	    (:maintainers
@@ -10806,15 +10806,15 @@
 		("Mekeor Melire" . "mekeor@posteo.de"))
 	       (:maintainer "Mekeor Melire" . "mekeor@posteo.de"))])
  (company .
-	  [(0 1 0 1 -4 20261130 238)
+	  [(0 1 0 1 -4 20261221 401)
 	   ((emacs
 	     (26 1))
 	    (posframe
 	     (1 5 1)))
 	   "Modular text completion framework" tar
 	   ((:url . "http://company-mode.github.io/")
-	    (:commit . "c3acb31650ad00777bbe98edbcd54d2a6b7f8980")
-	    (:revdesc . "c3acb31650ad")
+	    (:commit . "4313e55ffeab3ebc363aefdb9eed139c09a57269")
+	    (:revdesc . "4313e55ffeab")
 	    (:keywords "abbrev" "convenience" "matching")
 	    (:maintainers
 	     ("Dmitry Gutov" . "dmitry@gutov.dev"))
@@ -12763,6 +12763,24 @@
 	       (:maintainers
 		("Ag Ibragimov" . "agzam.ibragimov@gmail.com"))
 	       (:maintainer "Ag Ibragimov" . "agzam.ibragimov@gmail.com"))])
+ (consult-jj .
+	     [(0 1 0 1 -4 20261221 259)
+	      ((emacs
+		(29 1))
+	       (consult
+		(2 0))
+	       (transient
+		(0 3 0)))
+	      "Browse Jujutsu changes with Consult" tar
+	      ((:url . "https://github.com/lanceberge/consult-jj")
+	       (:commit . "6d768fbe4978ba5289ab547df6273acbbc6e5a7e")
+	       (:revdesc . "6d768fbe4978")
+	       (:keywords "vc" "tools" "convenience")
+	       (:authors
+		("Lance Bergeron" . "@lanceberge"))
+	       (:maintainers
+		("Lance Bergeron" . "@lanceberge"))
+	       (:maintainer "Lance Bergeron" . "@lanceberge"))])
  (consult-ls-git .
 		 [(0 1 0 1 -4 20250419 1320)
 		  ((emacs
@@ -16517,15 +16535,15 @@
 		   ("Campbell Barton" . "ideasman42@gmail.com"))
 		  (:maintainer "Campbell Barton" . "ideasman42@gmail.com"))])
  (diff-hl .
-	  [(0 1 0 1 -4 20261123 641)
+	  [(0 1 0 1 -4 20261221 345)
 	   ((cl-lib
 	     (0 2))
 	    (emacs
 	     (27 1)))
 	   "Highlight uncommitted changes using VC" tar
 	   ((:url . "https://github.com/dgutov/diff-hl")
-	    (:commit . "768b8f16943a85e096930ac0b5982ef681fcef30")
-	    (:revdesc . "768b8f16943a")
+	    (:commit . "d68f24806c45278244eb96f1715aab46ebebc58a")
+	    (:revdesc . "d68f24806c45")
 	    (:keywords "vc" "diff")
 	    (:authors
 	     ("Dmitry Gutov" . "dmitry@gutov.dev"))
@@ -21711,7 +21729,7 @@
 	   ("Peter Badida" . "keyweeusr@gmail.com"))
 	  (:maintainer "Peter Badida" . "keyweeusr@gmail.com"))])
  (ellama .
-	 [(0 1 0 1 -4 20261219 1703)
+	 [(0 1 0 1 -4 20261220 2154)
 	  ((emacs
 	    (28 1))
 	   (llm
@@ -21726,8 +21744,8 @@
 	    (1 2 3)))
 	  "Tool for interacting with LLMs" tar
 	  ((:url . "https://github.com/s-kostyaev/ellama")
-	   (:commit . "d8d92a83fcd8037786b95fd93aead785a343c492")
-	   (:revdesc . "d8d92a83fcd8")
+	   (:commit . "dc8feabd16d6c9a077764f28ab64e5c7dc592271")
+	   (:revdesc . "dc8feabd16d6")
 	   (:keywords "help" "local" "tools")
 	   (:authors
 	    ("Sergey Kostyaev" . "sskostyaev@gmail.com"))
@@ -41631,6 +41649,20 @@
 	(:maintainers
 	 ("Stefano Barbi" . "stefanobarbi@gmail.com"))
 	(:maintainer "Stefano Barbi" . "stefanobarbi@gmail.com"))])
+ (ilist-plus .
+	     [(0 1 0 1 -4 20261220 1916)
+	      ((emacs
+		(31 1)))
+	      "Rich outline sidebar driven off of imenu" tar
+	      ((:url . "https://github.com/benleis1/ilist-plus")
+	       (:commit . "b4d0fa5f6e9b04078ef6bd101102e4d29f35374c")
+	       (:revdesc . "b4d0fa5f6e9b")
+	       (:keywords "convenience" "outlines" "tools")
+	       (:authors
+		("Benjamin Leis" . "benleis1@gmail.com"))
+	       (:maintainers
+		("Benjamin Leis" . "benleis1@gmail.com"))
+	       (:maintainer "Benjamin Leis" . "benleis1@gmail.com"))])
  (image+ .
 	 [(0 6 3 1 -4 20150707 1616)
 	  ((cl-lib
@@ -51989,13 +52021,13 @@
 		     ("James Nguyen" . "james@jojojames.com"))
 		    (:maintainer "James Nguyen" . "james@jojojames.com"))])
  (mediawiki .
-	    [(0 1 0 1 -4 20261220 2018)
+	    [(0 1 0 1 -4 20261220 2153)
 	     ((emacs
 	       (28 1)))
 	     "Mediawiki frontend" tar
 	     ((:url . "https://github.com/hexmode/mediawiki-el")
-	      (:commit . "c1ccf98506b7501baa7ee0ca2ae6b49ea479f2b7")
-	      (:revdesc . "c1ccf98506b7")
+	      (:commit . "5119884c116aa1161132b219d4000f59ce115bf0")
+	      (:revdesc . "5119884c116a")
 	      (:keywords "mediawiki" "wikipedia" "network" "wiki")
 	      (:authors
 	       ("Mark A. Hershberger" . "mah@everybody.org"))
@@ -52535,11 +52567,11 @@
 			    (nil . "VítorSantosvhsoo@proton.me"))
 			   (:maintainer nil . "VítorSantosvhsoo@proton.me"))])
  (mew .
-      [(0 1 0 1 -4 20261220 632)
+      [(0 1 0 1 -4 20261220 2151)
        nil "Messaging in the Emacs World" tar
        ((:url . "https://github.com/kazu-yamamoto/Mew")
-	(:commit . "b711bbd74152697c54233be427dd827ee3237944")
-	(:revdesc . "b711bbd74152"))])
+	(:commit . "7b80191c5b362030eb0148d585362636c3bbae94")
+	(:revdesc . "7b80191c5b36"))])
  (mexican-holidays .
 		   [(0 0 9 1 -4 20210604 1421)
 		    nil "Mexico holidays for Emacs calendar" tar
@@ -85542,13 +85574,13 @@
 	    ("Taiki SUGAWARA" . "buzz.taiki@gmail.com"))
 	   (:maintainer "Taiki SUGAWARA" . "buzz.taiki@gmail.com"))])
  (ursa-ts-mode .
-	       [(1 3 13 1 -4 20261220 1343)
+	       [(1 3 14 1 -4 20261221 6)
 		((emacs
 		  (29 1)))
 		"Major mode for Ursa, using tree-sitter" tar
 		((:url . "https://github.com/ursalang/ursa-ts-mode")
-		 (:commit . "9b49676c33c3492424f966945090df4d9a3738c6")
-		 (:revdesc . "9b49676c33c3")
+		 (:commit . "6cccd0465d133e991cd41f8158f71caf64166b7b")
+		 (:revdesc . "6cccd0465d13")
 		 (:keywords "ursalang" "languages" "tree-sitter")
 		 (:authors
 		  ("Reuben Thomas" . "rrt@sc3d.org"))
