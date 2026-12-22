@@ -1238,7 +1238,7 @@
 		  ("Marcos Andrade" . "https://github.com/Marx-A00"))
 		 (:maintainer "Marcos Andrade" . "https://github.com/Marx-A00"))])
  (agent-shell .
-	      [(0 1 0 1 -4 20261221 2206)
+	      [(0 1 0 1 -4 20261222 952)
 	       ((emacs
 		 (29 1))
 		(shell-maker
@@ -1247,8 +1247,8 @@
 		 (0 21 1)))
 	       "Native agentic integrations for Claude Code, Gemini CLI, etc" tar
 	       ((:url . "https://github.com/xenodium/agent-shell")
-		(:commit . "4607044bc7a42c0c819a9d6c8c12e8a2199a4983")
-		(:revdesc . "4607044bc7a4"))])
+		(:commit . "0d0d3e1457e4f3c5a4ce8cd78f83f0959fd07432")
+		(:revdesc . "0d0d3e1457e4"))])
  (agent-shell-attention .
 			[(0 1 0 1 -4 20261114 2232)
 			 ((emacs
@@ -1431,20 +1431,22 @@
 	     ("Kang Tu" . "tninja@gmail.com"))
 	    (:maintainer "Kang Tu" . "tninja@gmail.com"))])
  (aider .
-	[(0 1 0 1 -4 20250506 1333)
+	[(0 1 0 1 -4 20251201 133)
 	 ((emacs
 	   (26 1))
 	  (transient
-	   (0 3 0))
+	   (0 9 0))
 	  (magit
 	   (2 1 0))
 	  (markdown-mode
-	   (2 5)))
-	 "AI assisted programming in Emacs with Aider" tar
+	   (2 5))
+	  (s
+	   (1 13 0)))
+	 "AI assisted programming with Aider and LLM" tar
 	 ((:url . "https://github.com/tninja/aider.el")
-	  (:commit . "0f3e7b0d6ea70f02bcc0356eda3e80ac6acb084c")
-	  (:revdesc . "0f3e7b0d6ea7")
-	  (:keywords "agent" "ai" "gpt" "sonnet" "llm" "aider" "gemini-pro" "deepseek" "ai-assisted-coding")
+	  (:commit . "5c2c093f20e14ca5f47ebbb35d4e198550f9fffc")
+	  (:revdesc . "5c2c093f20e1")
+	  (:keywords "ai" "gpt" "sonnet" "llm" "aider" "gemini-pro" "deepseek" "ai-assisted-coding")
 	  (:authors
 	   ("Kang Tu" . "tninja@gmail.com"))
 	  (:maintainers
@@ -6454,13 +6456,13 @@
 	       ("Michael Allan" . "mike@reluk.ca"))
 	      (:maintainer "Michael Allan" . "mike@reluk.ca"))])
  (brewpage .
-	   [(0 1 0 1 -4 20260910 1644)
+	   [(0 1 0 1 -4 20261222 714)
 	    ((emacs
 	      (27 1)))
 	    "Publish buffers/regions to brewpage.app" tar
 	    ((:url . "https://github.com/kochetkov-ma/brewpage-emacs")
-	     (:commit . "cc096fe8cefd39fde35189910467b018eddf6b25")
-	     (:revdesc . "cc096fe8cefd")
+	     (:commit . "153f82394c3ec26e39ca7b7690eb3d4f50487505")
+	     (:revdesc . "153f82394c3e")
 	     (:keywords "tools" "convenience")
 	     (:authors
 	      ("Maksim Kochetkov" . "apmatypa88@gmail.com"))
@@ -10806,15 +10808,15 @@
 		("Mekeor Melire" . "mekeor@posteo.de"))
 	       (:maintainer "Mekeor Melire" . "mekeor@posteo.de"))])
  (company .
-	  [(0 1 0 1 -4 20261221 401)
+	  [(0 1 0 1 -4 20261222 321)
 	   ((emacs
 	     (26 1))
 	    (posframe
 	     (1 5 1)))
 	   "Modular text completion framework" tar
 	   ((:url . "http://company-mode.github.io/")
-	    (:commit . "4313e55ffeab3ebc363aefdb9eed139c09a57269")
-	    (:revdesc . "4313e55ffeab")
+	    (:commit . "62071e1856e668be708c0a7f5c383e6cc202c81d")
+	    (:revdesc . "62071e1856e6")
 	    (:keywords "abbrev" "convenience" "matching")
 	    (:maintainers
 	     ("Dmitry Gutov" . "dmitry@gutov.dev"))
@@ -19614,7 +19616,7 @@
 	   ("Alexis" . "flexibeast@gmail.com"))
 	  (:maintainer "Alexis" . "flexibeast@gmail.com"))])
  (eca .
-      [(0 1 0 1 -4 20261218 1740)
+      [(0 1 0 1 -4 20261222 1003)
        ((emacs
 	 (28 1))
 	(dash
@@ -19629,8 +19631,8 @@
 	 (30 1)))
        "AI pair programming via ECA (Editor Code Assistant)" tar
        ((:url . "https://github.com/editor-code-assistant/eca-emacs")
-	(:commit . "b012dac67d0fb09667e488a6a3399041953742e5")
-	(:revdesc . "b012dac67d0f")
+	(:commit . "746f11d5639475f31f5b76036c74f51093510828")
+	(:revdesc . "746f11d56394")
 	(:keywords "tools")
 	(:authors
 	 ("Eric Dallo" . "ercdll1337@gmail.com"))
@@ -21502,13 +21504,13 @@
 	   ("Sergey Kostyaev" . "sskostyaev@gmail.com"))
 	  (:maintainer "Sergey Kostyaev" . "sskostyaev@gmail.com"))])
  (elisp-autofmt .
-		[(0 1 0 1 -4 20261221 2318)
+		[(0 1 0 1 -4 20261222 231)
 		 ((emacs
 		   (29 1)))
 		 "Emacs lisp auto-format" tar
 		 ((:url . "https://codeberg.org/ideasman42/emacs-elisp-autofmt")
-		  (:commit . "69914514f5b60d2ebeb9f5415702786437025f97")
-		  (:revdesc . "69914514f5b6")
+		  (:commit . "157f3d319499cf438b5c13170378e6f899b4f9d4")
+		  (:revdesc . "157f3d319499")
 		  (:authors
 		   ("Campbell Barton" . "ideasman42@gmail.com"))
 		  (:maintainers
@@ -35156,7 +35158,7 @@
 	   ("Anton Hibl" . "antonhibl11@gmail.com"))
 	  (:maintainer "Anton Hibl" . "antonhibl11@gmail.com"))])
  (gptel .
-	[(0 1 0 1 -4 20261221 453)
+	[(0 1 0 1 -4 20261222 242)
 	 ((emacs
 	   (27 1))
 	  (transient
@@ -35165,8 +35167,8 @@
 	   (30 1 0 0)))
 	 "Interact with ChatGPT or other LLMs" tar
 	 ((:url . "https://github.com/karthink/gptel")
-	  (:commit . "c40d110ea58ad41800e20fec1e01f02e57fbf538")
-	  (:revdesc . "c40d110ea58a")
+	  (:commit . "8be3336b62cbe741de2125c76c757b17c641a3c7")
+	  (:revdesc . "8be3336b62cb")
 	  (:keywords "convenience" "tools")
 	  (:authors
 	   ("Karthik Chikmagalur" . "karthik.chikmagalur@gmail.com"))
@@ -36028,13 +36030,13 @@
 	   ("Dionisis Spiliopoulos" . "dennisspiliopoylos@gmail.com"))
 	  (:maintainer "Dionisis Spiliopoulos" . "dennisspiliopoylos@gmail.com"))])
  (guava-themes .
-	       [(0 1 0 1 -4 20261221 507)
+	       [(0 1 0 1 -4 20261222 456)
 		((emacs
 		  (24 4)))
 		"A pack of plant-inspired themes" tar
 		((:url . "https://github.com/bormoge/guava-themes")
-		 (:commit . "93a3dec3f0be9785c55e912bf068652628943723")
-		 (:revdesc . "93a3dec3f0be")
+		 (:commit . "58168d192e96409bf9027bab1df6606eac7fb72d")
+		 (:revdesc . "58168d192e96")
 		 (:keywords "themes" "faces" "color")
 		 (:authors
 		  ("Geralld Borbón" . "geralldborbon@gmail.com"))
@@ -38436,15 +38438,15 @@
 		      ("Syohei YOSHIDA" . "syohex@gmail.com"))
 		     (:maintainer "Syohei YOSHIDA" . "syohex@gmail.com"))])
  (helm-org .
-	   [(0 1 0 1 -4 20250405 1720)
+	   [(0 1 0 1 -4 20261222 617)
 	    ((helm
 	      (4 0 2))
 	     (emacs
 	      (25 1)))
 	    "Helm for org headlines and keywords completion" tar
 	    ((:url . "https://github.com/emacs-helm/helm-org")
-	     (:commit . "4744ca7f8b35e17bafce9cb0093deb87a232699d")
-	     (:revdesc . "4744ca7f8b35")
+	     (:commit . "7d75b9759b004abbfe364c541bd0db1a02b69bd1")
+	     (:revdesc . "7d75b9759b00")
 	     (:authors
 	      ("Thierry Volpiatto" . "thievol@posteo.net"))
 	     (:maintainers
@@ -50051,7 +50053,7 @@
 	     (:revdesc . "9b9277021cd0")
 	     (:keywords "convenience"))])
  (magent .
-	 [(0 1 0 1 -4 20261129 1112)
+	 [(0 1 0 1 -4 20261222 246)
 	  ((emacs
 	    (29 1))
 	   (gptel
@@ -50061,13 +50063,11 @@
 	   (compat
 	    (30 1 0 0))
 	   (acp
-	    (0 13 1))
-	   (agent-shell
-	    (0 66 1)))
+	    (0 13 1)))
 	  "AI coding agent" tar
 	  ((:url . "https://github.com/jamie-cui/magent")
-	   (:commit . "c876997094bb9e7e8cbcb6133b072be15aea845f")
-	   (:revdesc . "c876997094bb")
+	   (:commit . "eb7ea166d62855de9f361874fa4b5894a34f18df")
+	   (:revdesc . "eb7ea166d628")
 	   (:keywords "tools" "ai" "copilot")
 	   (:authors
 	    ("Jamie Cui" . "jamie.cui@outlook.com"))
@@ -50849,7 +50849,7 @@
 	      (:commit . "605b01505ba30589c77ebb4c96834b5072ccbdd4")
 	      (:revdesc . "605b01505ba3"))])
  (magnus .
-	 [(0 1 0 1 -4 20261215 424)
+	 [(0 1 0 1 -4 20261222 330)
 	  ((emacs
 	    (28 1))
 	   (vterm
@@ -50860,8 +50860,8 @@
 	    (3 3 0)))
 	  "Manage multiple AI coding agents" tar
 	  ((:url . "https://github.com/hrishikeshs/magnus")
-	   (:commit . "828efd8454dc013cf19a52fed0c68c892d735c86")
-	   (:revdesc . "828efd8454dc")
+	   (:commit . "31604643f55876bcca1fd104274711b86b259f0d")
+	   (:revdesc . "31604643f558")
 	   (:keywords "tools" "processes" "convenience")
 	   (:authors
 	    ("Hrishikesh S" . "hrish2006@gmail.com"))
@@ -54349,13 +54349,13 @@
 		("Mikhail Rudenko" . "mike.rudenko@gmail.com"))
 	       (:maintainer "Mikhail Rudenko" . "mike.rudenko@gmail.com"))])
  (mu4e-autotask .
-		[(0 1 0 1 -4 20261218 953)
+		[(0 1 0 1 -4 20261222 852)
 		 ((emacs
 		   (29 1)))
 		 "Email automation for mu4e" tar
 		 ((:url . "https://github.com/laurynas-biveinis/mu4e-autotask")
-		  (:commit . "240db95e44ac3252721b1c1a5b04a10d5b25def6")
-		  (:revdesc . "240db95e44ac")
+		  (:commit . "5f79cf38fb2fd598f1429aec1044b3d2f2978341")
+		  (:revdesc . "5f79cf38fb2f")
 		  (:keywords "mail")
 		  (:authors
 		   ("Laurynas Biveinis" . "laurynas.biveinis@gmail.com"))
@@ -59032,7 +59032,7 @@
 		   ("Gustaf Waldemarson" . "gustaf.waldemarson~at~gmail.com"))
 		  (:maintainer "Salmane Bah" . "salmane.bah~at~u-bordeaux.fr"))])
  (opencode .
-	   [(0 1 0 1 -4 20261213 312)
+	   [(0 1 0 1 -4 20261222 414)
 	    ((emacs
 	      (31 1))
 	     (magit
@@ -59045,8 +59045,8 @@
 	      (0 1 4)))
 	    "Emacs interface to opencode" tar
 	    ((:url . "https://github.com/sczi/opencode.el")
-	     (:commit . "455ef39bb1e838e5e9da10fffbc0e6cd72a88934")
-	     (:revdesc . "455ef39bb1e8")
+	     (:commit . "e4f27c5654245a9c03da32cd7241401032b0c5ed")
+	     (:revdesc . "e4f27c565424")
 	     (:keywords "tools" "llm" "opencode")
 	     (:authors
 	      ("Scott Zimmermann" . "sczi@disroot.org"))
@@ -63338,13 +63338,13 @@
 	     ("Kelvin Hu" . "iniDOTkelvinATgmailDOTcom"))
 	    (:maintainer "Feng Shu" . "tumashuAT163.com"))])
  (organic-green-theme .
-		      [(0 1 0 1 -4 20261215 2310)
+		      [(0 1 0 1 -4 20261222 603)
 		       ((emacs
 			 (24 1)))
 		       "Light green color theme" tar
 		       ((:url . "https://github.com/kostafey/organic-green-theme")
-			(:commit . "41d8dd16fcfb4bbaa3adfcbc94fec3aeb9821efb")
-			(:revdesc . "41d8dd16fcfb")
+			(:commit . "d36201f98b47c7bfc6a9892d64457781e1d89218")
+			(:revdesc . "d36201f98b47")
 			(:keywords "faces")
 			(:authors
 			 ("Kostafey" . "kostafey@gmail.com"))
@@ -79516,11 +79516,11 @@
 		       ("Yuri D'Elia" . "wavexx@thregr.org"))
 		      (:maintainer "Yuri D'Elia" . "wavexx@thregr.org"))])
  (stgit .
-	[(0 1 0 1 -4 20261012 259)
+	[(0 1 0 1 -4 20261222 513)
 	 nil "Major mode for StGit interaction" tar
 	 ((:url . "http://stacked-git.github.io")
-	  (:commit . "b284e3826e0314693e2f61039b9167ce1b2d7e1d")
-	  (:revdesc . "b284e3826e03")
+	  (:commit . "1597000bd59461b189dff99faa40c884cf7c2391")
+	  (:revdesc . "1597000bd594")
 	  (:authors
 	   ("David Kågedal" . "davidk@lysator.liu.se"))
 	  (:maintainers
@@ -84748,13 +84748,13 @@
 		  ("Kadir Can etin" . "kadircancetin@gmail.com"))
 		 (:maintainer "Kadir Can etin" . "kadircancetin@gmail.com"))])
  (typst-overlay .
-		[(0 1 0 1 -4 20261221 2221)
+		[(0 1 0 1 -4 20261221 2336)
 		 ((emacs
 		   (29 1)))
 		 "Overlay Typst equations" tar
 		 ((:url . "https://github.com/hesampakdaman/typst-overlay")
-		  (:commit . "198195d18dd27b38bab44d4525b9243b29c133f5")
-		  (:revdesc . "198195d18dd2")
+		  (:commit . "b2f5e0a83bda1155c09d120d31efd6a2e5ad625b")
+		  (:revdesc . "b2f5e0a83bda")
 		  (:keywords "tools")
 		  (:authors
 		   ("Hesam Pakdaman" . "https://github.com/hesampakdaman"))
@@ -85601,13 +85601,13 @@
 	    ("Taiki SUGAWARA" . "buzz.taiki@gmail.com"))
 	   (:maintainer "Taiki SUGAWARA" . "buzz.taiki@gmail.com"))])
  (ursa-ts-mode .
-	       [(1 3 15 1 -4 20261221 2224)
+	       [(1 3 15 1 -4 20261221 2231)
 		((emacs
 		  (29 1)))
 		"Major mode for Ursa, using tree-sitter" tar
 		((:url . "https://github.com/ursalang/ursa-ts-mode")
-		 (:commit . "b26a0237e077fee4a2cee20b9031d3201a9b2bed")
-		 (:revdesc . "b26a0237e077")
+		 (:commit . "0b49fba53dcd5f443ee8bb226d2d03247b6a2d59")
+		 (:revdesc . "0b49fba53dcd")
 		 (:keywords "ursalang" "languages" "tree-sitter")
 		 (:authors
 		  ("Reuben Thomas" . "rrt@sc3d.org"))
