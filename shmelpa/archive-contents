@@ -18378,7 +18378,7 @@
 	  ("Katherine Whitlock" . "toroidal-code@gmail.com")
 	  ("Syohei YOSHIDA" . "syohex@gmail.com")))])
  (doom-modeline .
-		[(0 1 0 1 -4 20261220 1338)
+		[(0 1 0 1 -4 20261223 1200)
 		 ((emacs
 		   (25 1))
 		  (compat
@@ -18391,8 +18391,8 @@
 		   (2 1 6)))
 		 "A minimal and modern mode-line" tar
 		 ((:url . "https://github.com/seagle0128/doom-modeline")
-		  (:commit . "9194380dee2b01782d71ab0c5c36e7404fe81b8c")
-		  (:revdesc . "9194380dee2b")
+		  (:commit . "4d89986ad13da41f1d73a0cfbfae4c1551c50cbe")
+		  (:revdesc . "4d89986ad13d")
 		  (:keywords "faces" "mode-line")
 		  (:authors
 		   ("Vincent Zhang" . "seagle0128@gmail.com"))
@@ -20164,6 +20164,26 @@
 		(:maintainers
 		 ("Satoshi Egi" . "egisatoshi@gmail.com"))
 		(:maintainer "Satoshi Egi" . "egisatoshi@gmail.com"))])
+ (eglot-csharp .
+	       [(0 1 0 1 -4 20261222 1205)
+		((emacs
+		  (30 1))
+		 (eglot
+		  (1 16))
+		 (jsonrpc
+		  (1 0 0))
+		 (web-mode
+		  (17 3)))
+		"C# extension for the eglot LSP client" tar
+		((:url . "https://github.com/razzmatazz/eglot-csharp")
+		 (:commit . "9fc0d5e9978a37862b4453d1cbbd0c1707033226")
+		 (:revdesc . "9fc0d5e9978a")
+		 (:keywords "convenience" "languages" "csharp" "dotnet")
+		 (:authors
+		  ("Saulius Menkevičius" . "sauliusmenkevicius@fastmail.com"))
+		 (:maintainers
+		  ("Saulius Menkevičius" . "sauliusmenkevicius@fastmail.com"))
+		 (:maintainer "Saulius Menkevičius" . "sauliusmenkevicius@fastmail.com"))])
  (eglot-fsharp .
 	       [(0 1 0 1 -4 20250403 1925)
 		((emacs
@@ -25395,13 +25415,13 @@
 	      ("Peter Conrad" . "p.conrad@proton.me"))
 	     (:maintainer "Peter Conrad" . "p.conrad@proton.me"))])
  (evil-nerd-commenter .
-		      [(0 1 0 1 -4 20261221 431)
+		      [(0 1 0 1 -4 20261223 1326)
 		       ((emacs
 			 (29 1)))
 		       "Comment/uncomment lines efficiently. Like Nerd Commenter in Vim" tar
 		       ((:url . "https://github.com/redguardtoo/evil-nerd-commenter")
-			(:commit . "b57b7e8d8548095231397b30e9aaac22d8c65d93")
-			(:revdesc . "b57b7e8d8548")
+			(:commit . "4229e96282260d32b803259f85b33d697200d785")
+			(:revdesc . "4229e9628226")
 			(:keywords "convenience" "evil"))])
  (evil-nl-break-undo .
 		     [(0 1 0 1 -4 20240921 953)
@@ -57010,13 +57030,13 @@
 	   ("Martijn Terpstra" . "bigmartijn@gmail.com"))
 	  (:maintainer "Martijn Terpstra" . "bigmartijn@gmail.com"))])
  (nucleo-completion .
-		    [(0 1 0 1 -4 20261220 1352)
+		    [(0 1 0 1 -4 20261223 1455)
 		     ((emacs
 		       (29 1)))
 		     "Nucleo-backed completion style" tar
 		     ((:url . "https://github.com/kn66/nucleo-completion.el")
-		      (:commit . "902a1f10d27fbbd75d3198b4a110d5a959387e8e")
-		      (:revdesc . "902a1f10d27f")
+		      (:commit . "b02845e9f633b2364da3c22466db624c51c938b9")
+		      (:revdesc . "b02845e9f633")
 		      (:keywords "matching" "convenience")
 		      (:authors
 		       ("Nobu" . "https://github.com/kn66"))
@@ -85333,13 +85353,13 @@
 		 ("Karl Fogelmark" . "karlfogel@gmail.com"))
 		(:maintainer "Karl Fogelmark" . "karlfogel@gmail.com"))])
  (unison-ts-mode .
-		 [(0 1 0 1 -4 20261112 636)
+		 [(0 1 0 1 -4 20261223 1311)
 		  ((emacs
 		    (29 1)))
 		  "Tree-sitter support for Unison" tar
 		  ((:url . "https://github.com/fmguerreiro/unison-ts-mode")
-		   (:commit . "08b47a04cee62b440a680e614febf1e1d1576e06")
-		   (:revdesc . "08b47a04cee6")
+		   (:commit . "c958bdd8eef5d04b5212e919d1ec9aee6db18e0b")
+		   (:revdesc . "c958bdd8eef5")
 		   (:keywords "languages" "unison" "tree-sitter")
 		   (:authors
 		    ("Filipe Guerreiro" . "filipe.m.guerreiro@gmail.com"))
