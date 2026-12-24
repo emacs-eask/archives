@@ -1238,7 +1238,7 @@
 		  ("Marcos Andrade" . "https://github.com/Marx-A00"))
 		 (:maintainer "Marcos Andrade" . "https://github.com/Marx-A00"))])
  (agent-shell .
-	      [(0 1 0 1 -4 20261223 800)
+	      [(0 1 0 1 -4 20261223 1819)
 	       ((emacs
 		 (29 1))
 		(shell-maker
@@ -1247,8 +1247,8 @@
 		 (0 21 1)))
 	       "Native agentic integrations for Claude Code, Gemini CLI, etc" tar
 	       ((:url . "https://github.com/xenodium/agent-shell")
-		(:commit . "9e8538df78865a07a21131a401e0e5ff662e4804")
-		(:revdesc . "9e8538df7886"))])
+		(:commit . "f514d2b022195d5e9d8ab8d8f905ac5a9f4e8fb0")
+		(:revdesc . "f514d2b02219"))])
  (agent-shell-attention .
 			[(0 1 0 1 -4 20261114 2232)
 			 ((emacs
@@ -19616,7 +19616,7 @@
 	   ("Alexis" . "flexibeast@gmail.com"))
 	  (:maintainer "Alexis" . "flexibeast@gmail.com"))])
  (eca .
-      [(0 1 0 1 -4 20261223 1142)
+      [(0 1 0 1 -4 20261223 1757)
        ((emacs
 	 (28 1))
 	(dash
@@ -19631,8 +19631,8 @@
 	 (30 1)))
        "AI pair programming via ECA (Editor Code Assistant)" tar
        ((:url . "https://github.com/editor-code-assistant/eca-emacs")
-	(:commit . "26efea830bec9e0b21729630d84248e63360c4c4")
-	(:revdesc . "26efea830bec")
+	(:commit . "f0056c90be3692b719e166ea1abfd3324f31deeb")
+	(:revdesc . "f0056c90be36")
 	(:keywords "tools")
 	(:authors
 	 ("Eric Dallo" . "ercdll1337@gmail.com"))
@@ -26680,13 +26680,13 @@
        (:revdesc . "000009ce4adf")
        (:keywords "find" "file" "files" "helm" "fast" "finder"))])
  (f90-ts-mode .
-	      [(0 1 0 1 -4 20261221 1837)
+	      [(0 1 0 1 -4 20261223 1838)
 	       ((emacs
 		 (29 1)))
 	       "Tree-sitter based Fortran 90 mode" tar
 	       ((:url . "https://github.com/mscfd/emacs-f90-ts-mode")
-		(:commit . "bf214145c3f59f7930befa891237cfa637818665")
-		(:revdesc . "bf214145c3f5")
+		(:commit . "08d34a37d2e8908dc326ef1d6e972a92a433ebf3")
+		(:revdesc . "08d34a37d2e8")
 		(:keywords "languages" "treesitter" "fortran")
 		(:authors
 		 ("Martin Stein" . "mscfd@gmx.net"))
@@ -36858,15 +36858,15 @@
 		(:revdesc . "8c70b48fe5fb")
 		(:keywords "faces"))])
  (helm .
-       [(0 1 0 1 -4 20261223 616)
+       [(0 1 0 1 -4 20261223 650)
 	((helm-core
 	  (4 0 9))
 	 (wfnames
 	  (1 2)))
 	"Helm is an Emacs incremental and narrowing framework" tar
 	((:url . "https://emacs-helm.github.io/helm/")
-	 (:commit . "048427169902cbf023fb7fc7d1d67579a31d6c50")
-	 (:revdesc . "048427169902")
+	 (:commit . "9168170bf690506dbbae9eac6d043a787dedd395")
+	 (:revdesc . "9168170bf690")
 	 (:keywords "helm" "convenience" "files" "buffers" "grep" "completion" "lisp" "matching" "tools" "help" "package")
 	 (:authors
 	  ("Thierry Volpiatto" . "thievol@posteo.net"))
@@ -59052,7 +59052,7 @@
 		   ("Gustaf Waldemarson" . "gustaf.waldemarson~at~gmail.com"))
 		  (:maintainer "Salmane Bah" . "salmane.bah~at~u-bordeaux.fr"))])
  (opencode .
-	   [(0 1 0 1 -4 20261222 414)
+	   [(0 1 0 1 -4 20261223 1804)
 	    ((emacs
 	      (31 1))
 	     (magit
@@ -59065,8 +59065,8 @@
 	      (0 1 4)))
 	    "Emacs interface to opencode" tar
 	    ((:url . "https://github.com/sczi/opencode.el")
-	     (:commit . "e4f27c5654245a9c03da32cd7241401032b0c5ed")
-	     (:revdesc . "e4f27c565424")
+	     (:commit . "0642e5a27e89414db423c59d56a3343fee7d0739")
+	     (:revdesc . "0642e5a27e89")
 	     (:keywords "tools" "llm" "opencode")
 	     (:authors
 	      ("Scott Zimmermann" . "sczi@disroot.org"))
@@ -80164,6 +80164,20 @@
 		   ((:url . "https://github.com/TheSuspiciousWombat/SusColors-emacs")
 		    (:commit . "b4a979ee23e26e255b9a63525b0a28e810fab9ae")
 		    (:revdesc . "b4a979ee23e2"))])
+ (sv-kalender .
+	      [(0 1 0 1 -4 20261223 1337)
+	       ((emacs
+		 (29 1)))
+	       "Swedish calendar names and dates" tar
+	       ((:url . "https://github.com/impaktor/sv-kalender")
+		(:commit . "42933434d59e3ed9146dc05cadb551e46d24e328")
+		(:revdesc . "42933434d59e")
+		(:keywords "calendar" "swedish" "localization")
+		(:authors
+		 ("Daniel Jensen" . "daniel@bigwalter.net"))
+		(:maintainers
+		 ("Daniel Jensen" . "daniel@bigwalter.net"))
+		(:maintainer "Daniel Jensen" . "daniel@bigwalter.net"))])
  (sv-kalender-namnsdagar .
 			 [(1 0 1 -4 20240620 1416)
 			  ((emacs
