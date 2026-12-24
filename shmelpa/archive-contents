@@ -19616,7 +19616,7 @@
 	   ("Alexis" . "flexibeast@gmail.com"))
 	  (:maintainer "Alexis" . "flexibeast@gmail.com"))])
  (eca .
-      [(0 1 0 1 -4 20261223 1757)
+      [(0 1 0 1 -4 20261224 1446)
        ((emacs
 	 (28 1))
 	(dash
@@ -19631,8 +19631,8 @@
 	 (30 1)))
        "AI pair programming via ECA (Editor Code Assistant)" tar
        ((:url . "https://github.com/editor-code-assistant/eca-emacs")
-	(:commit . "f0056c90be3692b719e166ea1abfd3324f31deeb")
-	(:revdesc . "f0056c90be36")
+	(:commit . "8f4b322f1f8cff42b43dde3688a1fc11c401e35e")
+	(:revdesc . "8f4b322f1f8c")
 	(:keywords "tools")
 	(:authors
 	 ("Eric Dallo" . "ercdll1337@gmail.com"))
@@ -22560,19 +22560,21 @@
 	 ("Marco Antoniotti" . "marcoxa[at]gmail.com"))
 	(:maintainer "Marco Antoniotti" . "marcoxa[at]gmail.com"))])
  (emcp .
-       [(0 1 0 1 -4 20261222 1711)
+       [(0 1 0 1 -4 20261224 1414)
 	((emacs
 	  (30 1))
 	 (http-server
-	  (0 2 0))
+	  (0 3 0))
 	 (elisp-refs
 	  (1 6))
 	 (magit-section
-	  (4 0 0)))
+	  (4 0 0))
+	 (cond-star
+	  (1 0)))
 	"Lets your agent talk to Emacs" tar
 	((:url . "https://codeberg.org/martenlienen/emcp")
-	 (:commit . "68e6006e6e4955019411f21084ac643398b7b0cf")
-	 (:revdesc . "68e6006e6e49")
+	 (:commit . "79bbabfa548f7a0df76a0e882a68d28879a3e43b")
+	 (:revdesc . "79bbabfa548f")
 	 (:keywords "maint")
 	 (:authors
 	  ("Marten Lienen" . "ml@martenlienen.com"))
@@ -40674,13 +40676,15 @@
 		     (:revdesc . "f53697fca278")
 		     (:keywords "comm" "data" "processes" "hypermedia"))])
  (http-server .
-	      [(0 1 0 1 -4 20261210 1628)
+	      [(0 1 0 1 -4 20261224 1403)
 	       ((emacs
-		 (30 1)))
+		 (30 1))
+		(cond-star
+		 (1 1)))
 	       "Speaks HTTP for you" tar
 	       ((:url . "https://codeberg.org/martenlienen/http-server.el")
-		(:commit . "d8d4e18ffba32d7bb062c1f40aff90474f49b72c")
-		(:revdesc . "d8d4e18ffba3")
+		(:commit . "6f47a2cda9c0576a00043bd86080d373b1e8cffc")
+		(:revdesc . "6f47a2cda9c0")
 		(:keywords "comm")
 		(:authors
 		 ("Marten Lienen" . "ml@martenlienen.com"))
@@ -51426,13 +51430,13 @@
 		  ("Jen-Chieh Shen" . "jcs090218@gmail.com"))
 		 (:maintainer "Antoine R. Dumont" . "(@ardumont)"))])
  (markdown-ts-appear .
-		     [(0 1 0 1 -4 20261213 1414)
+		     [(0 1 0 1 -4 20261224 1414)
 		      ((emacs
 			(31 1)))
 		      "Reveal Markdown source at point" tar
 		      ((:url . "https://github.com/Thysrael/markdown-ts-appear")
-		       (:commit . "d9bf8c6f12094a1574d831cc613c75a6ae7d57db")
-		       (:revdesc . "d9bf8c6f1209")
+		       (:commit . "c3743d5990b2129e48508b502ef263d0c7643b4f")
+		       (:revdesc . "c3743d5990b2")
 		       (:keywords "text" "convenience")
 		       (:authors
 			("Thysrael" . "thysrael@163.com"))
@@ -52914,13 +52918,13 @@
 		    ("Akinori MUSHA" . "knu@iDaemons.org"))
 		   (:maintainer "Akinori MUSHA" . "knu@iDaemons.org"))])
  (minibuffer-frame .
-		   [(0 1 0 1 -4 20261001 1523)
+		   [(0 1 0 1 -4 20261224 1620)
 		    ((emacs
 		      (28 1)))
 		    "Minibuffer in centered child frame" tar
 		    ((:url . "https://github.com/zHaOdANiuu/minibuffer-frame")
-		     (:commit . "48d84b60773d194d3f896844f52c6cce7c325971")
-		     (:revdesc . "48d84b60773d")
+		     (:commit . "e42c0c4fe88a0f151d7999ee1a7bdd2da4c0d5a0")
+		     (:revdesc . "e42c0c4fe88a")
 		     (:keywords "convenience" "minibuffer" "child-frame")
 		     (:authors
 		      ("zhaodaniu" . "zhaodaniu1@gmail.com"))
@@ -53142,13 +53146,13 @@
 		("Mariusz Klochowicz" . "mariusz@klochowicz.com"))
 	       (:maintainer "Mariusz Klochowicz" . "mariusz@klochowicz.com"))])
  (mistty .
-	 [(0 1 0 1 -4 20261214 1346)
+	 [(0 1 0 1 -4 20261224 1043)
 	  ((emacs
 	    (29 1)))
 	  "Shell/Comint alternative based on term.el" tar
 	  ((:url . "https://github.com/szermatt/mistty")
-	   (:commit . "958228e8067372b2c24b19ff626d2ed3594e7188")
-	   (:revdesc . "958228e80673")
+	   (:commit . "f6c0bb0eda36d77b00fb1dbc7db41cd28eac698d")
+	   (:revdesc . "f6c0bb0eda36")
 	   (:keywords "convenience" "unix")
 	   (:authors
 	    ("Stephane Zermatten" . "szermatt@gmx.net"))
@@ -57030,13 +57034,13 @@
 	   ("Martijn Terpstra" . "bigmartijn@gmail.com"))
 	  (:maintainer "Martijn Terpstra" . "bigmartijn@gmail.com"))])
  (nucleo-completion .
-		    [(0 1 0 1 -4 20261223 1455)
+		    [(0 1 0 1 -4 20261224 1110)
 		     ((emacs
 		       (29 1)))
 		     "Nucleo-backed completion style" tar
 		     ((:url . "https://github.com/kn66/nucleo-completion.el")
-		      (:commit . "b02845e9f633b2364da3c22466db624c51c938b9")
-		      (:revdesc . "b02845e9f633")
+		      (:commit . "bd28ce824b0c428e7d7f6690119b1c7fdf3335b3")
+		      (:revdesc . "bd28ce824b0c")
 		      (:keywords "matching" "convenience")
 		      (:authors
 		       ("Nobu" . "https://github.com/kn66"))
@@ -75980,13 +75984,13 @@
 		    ("Dustin Fechner" . "dfe@rtrn.io"))
 		   (:maintainer "Dustin Fechner" . "dfe@rtrn.io"))])
  (shen-elisp .
-	     [(0 1 0 1 -4 20261222 2232)
+	     [(0 1 0 1 -4 20261224 1211)
 	      ((emacs
 		(25 1)))
 	      "An implementation of the Shen programming language" tar
 	      ((:url . "https://github.com/pierre-rouleau/shen-elisp")
-	       (:commit . "f0e6aad2c99f3aa6b296b87ba17f349bf0c2ca11")
-	       (:revdesc . "f0e6aad2c99f")
+	       (:commit . "2c813764ee7ce876d8ebe8c0101847bb20b06a8c")
+	       (:revdesc . "2c813764ee7c")
 	       (:keywords "languages" "shen" "elisp")
 	       (:maintainers
 		("Pierre Rouleau" . "prouleau001@gmail.com"))
@@ -81447,7 +81451,7 @@
 	  ("Mark T. Kennedy" . "mtk@acm.org"))
 	 (:maintainer "Mark T. Kennedy" . "mtk@acm.org"))])
  (telega .
-	 [(0 1 0 1 -4 20261218 837)
+	 [(0 1 0 1 -4 20261224 1705)
 	  ((emacs
 	    (27 1))
 	   (visual-fill-column
@@ -81456,8 +81460,8 @@
 	    (0 9 0)))
 	  "Telegram client (unofficial)" tar
 	  ((:url . "https://github.com/zevlg/telega.el")
-	   (:commit . "08ba2e493f1f1145e4f2940bf9c5784253fdc9d0")
-	   (:revdesc . "08ba2e493f1f")
+	   (:commit . "895ed4bf09def8197800949c2cb776deda33fa95")
+	   (:revdesc . "895ed4bf09de")
 	   (:keywords "comm")
 	   (:authors
 	    ("Zajcev Evgeny" . "zevlg@yandex.ru"))
