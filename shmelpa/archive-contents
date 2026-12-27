@@ -8509,13 +8509,13 @@
 			  ("Ben Yelsey" . "byelsey1@gmail.com"))
 			 (:maintainer "Ben Yelsey" . "byelsey1@gmail.com"))])
  (chezmoi .
-	  [(0 1 0 1 -4 20261112 1857)
+	  [(0 1 0 1 -4 20261227 16)
 	   ((emacs
 	     (27 1)))
 	   "A package for interacting with chezmoi" tar
 	   ((:url . "http://www.github.com/tuh8888/chezmoi.el")
-	    (:commit . "a7382020a929274e07b5318af9ba7dd8d64300b7")
-	    (:revdesc . "a7382020a929")
+	    (:commit . "bd5e07071ee766818454e8c7a815d8ba78c7bccd")
+	    (:revdesc . "bd5e07071ee7")
 	    (:keywords "vc"))])
  (chinese-conv .
 	       [(0 1 0 1 -4 20170807 2128)
@@ -13194,36 +13194,6 @@
 	    (:maintainers
 	     ("Bozhidar Batsov" . "bozhidar@batsov.dev"))
 	    (:maintainer "Bozhidar Batsov" . "bozhidar@batsov.dev"))])
- (copilot-chat .
-	       [(0 1 0 1 -4 20260401 836)
-		((emacs
-		  (30 1))
-		 (aio
-		  (1 0))
-		 (request
-		  (0 3 2))
-		 (transient
-		  (0 8 3))
-		 (polymode
-		  (0 2 2))
-		 (org
-		  (9 4 6))
-		 (markdown-mode
-		  (2 6))
-		 (shell-maker
-		  (0 76 2))
-		 (mcp
-		  (0 1 0)))
-		"Copilot chat interface" tar
-		((:url . "https://github.com/chep/copilot-chat.el")
-		 (:commit . "444c7a5114ba483c3c37fb95ea2888c5539fc9c8")
-		 (:revdesc . "444c7a5114ba")
-		 (:keywords "convenience" "tools")
-		 (:authors
-		  ("cedric.chepied" . "cedric.chepied@gmail.com"))
-		 (:maintainers
-		  ("cedric.chepied" . "cedric.chepied@gmail.com"))
-		 (:maintainer "cedric.chepied" . "cedric.chepied@gmail.com"))])
  (copy-as-format .
 		 [(0 0 9 1 -4 20231112 1710)
 		  ((cl-lib
@@ -32721,6 +32691,38 @@
        (:maintainers
 	("Yann Hodique" . "yhodique@gmail.com"))
        (:maintainer "Yann Hodique" . "yhodique@gmail.com"))])
+ (gh-copilot-chat .
+		  [(0 1 0 1 -4 20261110 1331)
+		   ((emacs
+		     (30 1))
+		    (aio
+		     (1 0))
+		    (request
+		     (0 3 2))
+		    (transient
+		     (0 8 3))
+		    (polymode
+		     (0 2 2))
+		    (org
+		     (9 4 6))
+		    (markdown-mode
+		     (2 6))
+		    (shell-maker
+		     (0 76 2))
+		    (mcp
+		     (0 1 0))
+		    (web-server
+		     (0 1 2)))
+		   "Copilot chat interface" tar
+		   ((:url . "https://github.com/chep/gh-copilot-chat.el")
+		    (:commit . "620a2a7f4284f534426a7f8b5185737ac99d1a1d")
+		    (:revdesc . "620a2a7f4284")
+		    (:keywords "convenience" "tools")
+		    (:authors
+		     ("cedric.chepied" . "cedric.chepied@gmail.com"))
+		    (:maintainers
+		     ("cedric.chepied" . "cedric.chepied@gmail.com"))
+		    (:maintainer "cedric.chepied" . "cedric.chepied@gmail.com"))])
  (gh-md .
 	[(0 1 1 1 -4 20220316 1432)
 	 ((emacs
@@ -40190,13 +40192,13 @@
 	       ("8dcc" . "8dcc.git@gmail.com"))
 	      (:maintainer "8dcc" . "8dcc.git@gmail.com"))])
  (hl-prog-extra .
-		[(0 1 0 1 -4 20261223 444)
+		[(0 1 0 1 -4 20261227 322)
 		 ((emacs
 		   (27 1)))
 		 "Customizable highlighting for source-code" tar
 		 ((:url . "https://codeberg.org/ideasman42/emacs-hl-prog-extra")
-		  (:commit . "6da7de3388e3eac84074b3bb6f9f4980e4856761")
-		  (:revdesc . "6da7de3388e3")
+		  (:commit . "fa521a1d09d2be6e287eada0999aed94df5c9486")
+		  (:revdesc . "fa521a1d09d2")
 		  (:keywords "convenience")
 		  (:authors
 		   ("Campbell Barton" . "ideasman42@gmail.com"))
@@ -67058,7 +67060,7 @@
 	    ("Damien Cassou" . "damien.cassou@gmail.com"))
 	   (:maintainer "Damien Cassou" . "damien.cassou@gmail.com"))])
  (pimacs .
-	 [(0 1 0 1 -4 20261220 509)
+	 [(0 1 0 1 -4 20261227 311)
 	  ((emacs
 	    (29 1))
 	   (compat
@@ -67073,8 +67075,8 @@
 	    (0 3 7)))
 	  "Emacs Client for Pi" tar
 	  ((:url . "https://github.com/ananthakumaran/pimacs.el")
-	   (:commit . "122574db57ab265ccc8538e96dd5a7a35a7266e5")
-	   (:revdesc . "122574db57ab")
+	   (:commit . "a5d8d6340fd0d29756ce4483e0ba73a0c2452ca0")
+	   (:revdesc . "a5d8d6340fd0")
 	   (:keywords "convenience" "processes")
 	   (:authors
 	    ("Anantha kumaran" . "ananthakumaran@gmail.com"))
