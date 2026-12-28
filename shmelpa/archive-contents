@@ -2907,13 +2907,13 @@
 		("Simon Lin" . "n.sibetz@gmail.com"))
 	       (:maintainer "Alex Chen" . "fizban007@gmail.com"))])
  (as-org .
-	 [(0 1 0 1 -4 20261222 1935)
+	 [(0 1 0 1 -4 20261227 2127)
 	  ((emacs
 	    (29 1)))
 	  "Edit Markdown as Org and Org as Markdown" tar
 	  ((:url . "https://github.com/agzam/as-org.el")
-	   (:commit . "e574fd8d51743dcbcffe134e3e21398264c081a1")
-	   (:revdesc . "e574fd8d5174")
+	   (:commit . "8617ef4c72293b0375ec1f7c13bad343f51c114f")
+	   (:revdesc . "8617ef4c7229")
 	   (:keywords "text" "outlines" "convenience")
 	   (:authors
 	    ("Ag Ibragimov" . "agzam.ibragimov@gmail.com"))
@@ -9274,13 +9274,13 @@
 		       ("Arteen Abrishami" . "arteen@ucla.edu"))
 		      (:maintainer "Arteen Abrishami" . "arteen@ucla.edu"))])
  (clatter .
-	  [(0 1 0 1 -4 20261226 1252)
+	  [(0 1 0 1 -4 20261228 400)
 	   ((emacs
 	     (30 1)))
 	   "An IRCv3-compliant IRC client" tar
 	   ((:url . "https://github.com/parenworks/clatter.el")
-	    (:commit . "7bdc129207230a1bfdeac3b761f1f6e6cbcf2ff0")
-	    (:revdesc . "7bdc12920723")
+	    (:commit . "780b5d388bad3032d08b36f3e98060f0c48e8b10")
+	    (:revdesc . "780b5d388bad")
 	    (:keywords "comm" "irc")
 	    (:authors
 	     ("Glenn Thompson" . "glenn@paren.works"))
@@ -10808,15 +10808,15 @@
 		("Mekeor Melire" . "mekeor@posteo.de"))
 	       (:maintainer "Mekeor Melire" . "mekeor@posteo.de"))])
  (company .
-	  [(0 1 0 1 -4 20261224 446)
+	  [(0 1 0 1 -4 20261228 250)
 	   ((emacs
 	     (26 1))
 	    (posframe
 	     (1 5 1)))
 	   "Modular text completion framework" tar
 	   ((:url . "http://company-mode.github.io/")
-	    (:commit . "a230bd64e2d78d98e5d0ddf9930cf8fbba39c8da")
-	    (:revdesc . "a230bd64e2d7")
+	    (:commit . "1ec4e0ac48c4e6c8e5cc36fcb53db05efd44dcd6")
+	    (:revdesc . "1ec4e0ac48c4")
 	    (:keywords "abbrev" "convenience" "matching")
 	    (:maintainers
 	     ("Dmitry Gutov" . "dmitry@gutov.dev"))
@@ -12766,7 +12766,7 @@
 		("Ag Ibragimov" . "agzam.ibragimov@gmail.com"))
 	       (:maintainer "Ag Ibragimov" . "agzam.ibragimov@gmail.com"))])
  (consult-jj .
-	     [(0 1 0 1 -4 20261227 1825)
+	     [(0 1 0 1 -4 20261228 132)
 	      ((emacs
 		(29 1))
 	       (consult
@@ -12775,14 +12775,32 @@
 		(0 3 0)))
 	      "Browse Jujutsu changes with Consult" tar
 	      ((:url . "https://github.com/lanceberge/consult-jj")
-	       (:commit . "7002a76d19873819d6232cf9e879ef4e9c696333")
-	       (:revdesc . "7002a76d1987")
+	       (:commit . "f228f025c8cfdb4fe8ef815a37a329e09cd1f336")
+	       (:revdesc . "f228f025c8cf")
 	       (:keywords "vc" "tools" "convenience")
 	       (:authors
 		("Lance Bergeron" . "@lanceberge"))
 	       (:maintainers
 		("Lance Bergeron" . "@lanceberge"))
 	       (:maintainer "Lance Bergeron" . "@lanceberge"))])
+ (consult-jj-embark .
+		    [(0 1 0 1 -4 20261227 1825)
+		     ((emacs
+		       (29 1))
+		      (consult-jj
+		       (0 1 0))
+		      (embark
+		       (1 0)))
+		     "Embark actions for consult-jj" tar
+		     ((:url . "https://github.com/lanceberge/consult-jj")
+		      (:commit . "7002a76d19873819d6232cf9e879ef4e9c696333")
+		      (:revdesc . "7002a76d1987")
+		      (:keywords "vc" "tools" "convenience")
+		      (:authors
+		       ("Lance Bergeron" . "@lanceberge"))
+		      (:maintainers
+		       ("Lance Bergeron" . "@lanceberge"))
+		      (:maintainer "Lance Bergeron" . "@lanceberge"))])
  (consult-ls-git .
 		 [(0 1 0 1 -4 20250419 1320)
 		  ((emacs
@@ -25965,6 +25983,19 @@
 		  (:maintainers
 		   ("clsty" . "celestial.y@outlook.com"))
 		  (:maintainer "clsty" . "celestial.y@outlook.com"))])
+ (evil-twin .
+	    [(0 1 0 1 -4 20261227 2127)
+	     ((emacs
+	       (25 1))
+	      (key-chord
+	       (0 6))
+	      (evil
+	       (1 0 0)))
+	     "Evil-state-aware key chords" tar
+	     ((:url . "https://github.com/teeann/evil-twin")
+	      (:commit . "201af37a7d27dd8c25f84109683ecedc16d4777c")
+	      (:revdesc . "201af37a7d27")
+	      (:keywords "convenience" "evil" "keyboard" "chord"))])
  (evil-vimish-fold .
 		   [(0 3 1 -4 20200122 117)
 		    ((emacs
@@ -26321,13 +26352,13 @@
 	     ("Roland Walker" . "walker@pobox.com"))
 	    (:maintainer "Roland Walker" . "walker@pobox.com"))])
  (expui-icons .
-	      [(0 1 0 1 -4 20261207 329)
+	      [(0 1 0 1 -4 20261228 328)
 	       ((emacs
 		 (29 1)))
 	       "Icons from IntelliJ's New UI" tar
 	       ((:url . "https://github.com/wwulfric/expui-icons")
-		(:commit . "69fc0db920c16ea49997c9bc6f1152ad136d91f5")
-		(:revdesc . "69fc0db920c1")
+		(:commit . "0ce29b0505ba7dab62a6f387756883f799575a4f")
+		(:revdesc . "0ce29b0505ba")
 		(:keywords "convenience" "files")
 		(:authors
 		 ("Lufei Wang" . "wwulfric@gmail.com"))
@@ -51328,13 +51359,13 @@
 		      ("Daniel Vianna" . "dmlvianna@gmail.com"))
 		     (:maintainer "Daniel Vianna" . "dmlvianna@gmail.com"))])
  (markdown-mode .
-		[(0 1 0 1 -4 20261225 1017)
+		[(0 1 0 1 -4 20261228 21)
 		 ((emacs
 		   (28 1)))
 		 "Major mode for Markdown-formatted text" tar
 		 ((:url . "https://jblevins.org/projects/markdown-mode/")
-		  (:commit . "d459eb72b066ecbf141d130cc0f8879ad875ecf8")
-		  (:revdesc . "d459eb72b066")
+		  (:commit . "6fbe30efcf41d6df9a17ca46be672810a0e91f13")
+		  (:revdesc . "6fbe30efcf41")
 		  (:keywords "markdown" "github flavored markdown" "itex")
 		  (:authors
 		   ("Jason R. Blevins" . "jblevins@xbeta.org"))
@@ -62429,7 +62460,7 @@
 		("Andros Fenollosa" . "hi@andros.dev"))
 	       (:maintainer "Andros Fenollosa" . "hi@andros.dev"))])
  (org-special-block-extras .
-			   [(0 1 0 1 -4 20261219 1035)
+			   [(0 1 0 1 -4 20261228 552)
 			    ((s
 			      (1 13 1))
 			     (dash
@@ -62444,8 +62475,8 @@
 			      (2 0)))
 			    "Org's *bold*, [[links]], red:text work in details, graph, math" tar
 			    ((:url . "https://alhassy.com/org-special-block-extras")
-			     (:commit . "36f7f7868abb2106dd3378245572e3ee75f38853")
-			     (:revdesc . "36f7f7868abb")
+			     (:commit . "62ab229e632af1d3f6be2db41c50fb365f45e81c")
+			     (:revdesc . "62ab229e632a")
 			     (:keywords "org" "blocks" "colors" "convenience")
 			     (:authors
 			      ("Musa Al-hassy" . "alhassy@gmail.com"))
@@ -76010,13 +76041,13 @@
 		    ("Dustin Fechner" . "dfe@rtrn.io"))
 		   (:maintainer "Dustin Fechner" . "dfe@rtrn.io"))])
  (shen-elisp .
-	     [(0 1 0 1 -4 20261227 2118)
+	     [(0 1 0 1 -4 20261228 301)
 	      ((emacs
 		(25 1)))
 	      "An implementation of the Shen programming language" tar
 	      ((:url . "https://github.com/pierre-rouleau/shen-elisp")
-	       (:commit . "206d5dc3944e8e7e303a098b4521838cdf9727c5")
-	       (:revdesc . "206d5dc3944e")
+	       (:commit . "3dc9e037e914832bc08b4967eea6d6694ca17165")
+	       (:revdesc . "3dc9e037e914")
 	       (:keywords "languages" "shen" "elisp")
 	       (:maintainers
 		("Pierre Rouleau" . "prouleau001@gmail.com"))
@@ -77040,7 +77071,7 @@
 	("Chunyang Xu" . "mail@xuchunyang.me"))
        (:maintainer "Chunyang Xu" . "mail@xuchunyang.me"))])
  (slack .
-	[(0 1 0 1 -4 20261215 9)
+	[(0 1 0 1 -4 20261227 2231)
 	 ((websocket
 	   (1 12))
 	  (request
@@ -77061,8 +77092,8 @@
 	   (0 3)))
 	 "Slack client" tar
 	 ((:url . "https://github.com/emacs-slack/emacs-slack")
-	  (:commit . "f14f74fd6b071eb4e376ccde7aa6b30683e006e4")
-	  (:revdesc . "f14f74fd6b07")
+	  (:commit . "c99e848c1ebd8bade86e6e87a43b6130e0a011a5")
+	  (:revdesc . "c99e848c1ebd")
 	  (:keywords "tools")
 	  (:authors
 	   ("yuya.minami" . "yuya.minami@yuyaminami-no-MacBook-Pro.local"))
