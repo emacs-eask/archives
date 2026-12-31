@@ -880,13 +880,13 @@
 	       (:commit . "ae8788b5851ea353fbb80ab586a3bbd5dc8e91aa")
 	       (:revdesc . "ae8788b5851e"))])
  (acp .
-      [(0 1 0 1 -4 20261211 602)
+      [(0 1 0 1 -4 20261231 959)
        ((emacs
 	 (28 1)))
        "An ACP (Agent Client Protocol) implementation" tar
        ((:url . "https://github.com/xenodium/acp.el")
-	(:commit . "d88257acea098a4777366a42c177a27f0b2ca103")
-	(:revdesc . "d88257acea09"))])
+	(:commit . "12aed56003558b0741a76c0a6636db7de55ba360")
+	(:revdesc . "12aed5600355"))])
  (act-mode .
 	   [(1 0 1 -4 20240718 39)
 	    ((emacs
@@ -1238,17 +1238,17 @@
 		  ("Marcos Andrade" . "https://github.com/Marx-A00"))
 		 (:maintainer "Marcos Andrade" . "https://github.com/Marx-A00"))])
  (agent-shell .
-	      [(0 1 0 1 -4 20261230 2234)
+	      [(0 1 0 1 -4 20261231 1623)
 	       ((emacs
 		 (29 1))
 		(shell-maker
 		 (0 98 9))
 		(acp
-		 (0 21 1)))
+		 (0 22 1)))
 	       "Native agentic integrations for Claude Code, Gemini CLI, etc" tar
 	       ((:url . "https://github.com/xenodium/agent-shell")
-		(:commit . "39ca6ef2506d7f35850dd4089b0dce8b52452dc0")
-		(:revdesc . "39ca6ef2506d"))])
+		(:commit . "eccffa8a024ef92376e855e3725e4848a51607cc")
+		(:revdesc . "eccffa8a024e"))])
  (agent-shell-attention .
 			[(0 1 0 1 -4 20261114 2232)
 			 ((emacs
@@ -1414,7 +1414,7 @@
 		   ("Matthew Carter" . "m@ahungry.com"))
 		  (:maintainer "Matthew Carter" . "m@ahungry.com"))])
  (ai-code .
-	  [(0 1 0 1 -4 20261229 2153)
+	  [(0 1 0 1 -4 20261231 923)
 	   ((emacs
 	     (29 1))
 	    (transient
@@ -1423,8 +1423,8 @@
 	     (2 1 0)))
 	   "Unified interface for AI coding backends such as Codex CLI, Pi, Antigravity CLI, Claude Code, etc" tar
 	   ((:url . "https://github.com/tninja/ai-code-interface.el")
-	    (:commit . "e92525b8795d1ba72973f9d75422e01b0a9a56a5")
-	    (:revdesc . "e92525b8795d")
+	    (:commit . "ddbc120ef3f9aa72ddada880e170c01d2c45a47b")
+	    (:revdesc . "ddbc120ef3f9")
 	    (:authors
 	     ("Kang Tu" . "tninja@gmail.com"))
 	    (:maintainers
@@ -18933,11 +18933,11 @@
 		 ("Sergei Nosov" . "sergei.nosov[at]gmail.com"))
 		(:maintainer "Sergei Nosov" . "sergei.nosov[at]gmail.com"))])
  (dune .
-       [(0 1 0 1 -4 20261123 2029)
+       [(0 1 0 1 -4 20261231 1637)
 	nil "Integration with the dune build system" tar
 	((:url . "https://github.com/ocaml/dune")
-	 (:commit . "002a58170ee03b1adde695fb07d345ce12a5bcf4")
-	 (:revdesc . "002a58170ee0"))])
+	 (:commit . "cefa9a89b80463572cee60fa4a4c70a1de27bda0")
+	 (:revdesc . "cefa9a89b804"))])
  (dune-format .
 	      [(0 1 -1 1 -4 20210505 108)
 	       ((reformatter
@@ -20443,7 +20443,7 @@
 	       (:revdesc . "9630dfac9549")
 	       (:keywords "convenience" "languages" "tools"))])
  (ekg .
-      [(0 8 0 1 -4 20261229 1541)
+      [(0 8 0 1 -4 20261231 1713)
        ((triples
 	 (0 6 1))
 	(emacs
@@ -20454,8 +20454,8 @@
 	 (20261030 946)))
        "A system for recording and linking information" tar
        ((:url . "https://github.com/ahyatt/ekg")
-	(:commit . "6e367349b5983dc8415705f1c1b789f1bd987b61")
-	(:revdesc . "6e367349b598")
+	(:commit . "ec717e8486f4a13eea0119cf61a0b22bcd622339")
+	(:revdesc . "ec717e8486f4")
 	(:keywords "outlines" "hypermedia")
 	(:authors
 	 ("Andrew Hyatt" . "ahyatt@gmail.com"))
@@ -20463,7 +20463,7 @@
 	 ("Andrew Hyatt" . "ahyatt@gmail.com"))
 	(:maintainer "Andrew Hyatt" . "ahyatt@gmail.com"))])
  (ekg-agent .
-	    [(0 0 1 1 -4 20261229 1541)
+	    [(0 0 1 1 -4 20261231 1713)
 	     ((emacs
 	       (28 1))
 	      (ekg
@@ -20472,8 +20472,8 @@
 	       (1 2)))
 	     "Agentic actions for ekg" tar
 	     ((:url . "https://github.com/ahyatt/ekg")
-	      (:commit . "6e367349b5983dc8415705f1c1b789f1bd987b61")
-	      (:revdesc . "6e367349b598")
+	      (:commit . "ec717e8486f4a13eea0119cf61a0b22bcd622339")
+	      (:revdesc . "ec717e8486f4")
 	      (:keywords "outlines" "hypermedia")
 	      (:authors
 	       ("Andrew Hyatt" . "ahyatt@gmail.com"))
@@ -21302,7 +21302,7 @@
 		     ("Xu Fasheng" . "fasheng[AT]fasheng.info"))
 		    (:maintainer "Xu Fasheng" . "fasheng[AT]fasheng.info"))])
  (elfeed-protocol-freshrss .
-			   [(0 1 0 1 -4 20260920 119)
+			   [(0 1 0 1 -4 20261231 243)
 			    ((emacs
 			      (29 1))
 			     (elfeed
@@ -21317,8 +21317,8 @@
 			      (0 3 2)))
 			    "FreshRSS compatible gReader protocol implementation for elfeed" tar
 			    ((:url . "https://codeberg.org/lou/elfeed-protocol-freshrss")
-			     (:commit . "5b282ae09f994d9d63ac2f7aa0d07414d9802464")
-			     (:revdesc . "5b282ae09f99")
+			     (:commit . "25020d9873d49891ea44cd454809b8bbb9c561c0")
+			     (:revdesc . "25020d9873d4")
 			     (:authors
 			      ("Lou Woell" . "lou@repetitions.de"))
 			     (:maintainers
@@ -24300,13 +24300,13 @@
 		  ("Masahiro Hayashi" . "mhayashi1120@gmail.com"))
 		 (:maintainer "Masahiro Hayashi" . "mhayashi1120@gmail.com"))])
  (ess .
-      [(0 1 0 1 -4 20261226 2107)
+      [(0 1 0 1 -4 20261231 1502)
        ((emacs
 	 (25 1)))
        "Emacs Speaks Statistics" tar
        ((:url . "https://ess.r-project.org/")
-	(:commit . "c61aaa4c8c051d9003865a55eaf66ed21429cf88")
-	(:revdesc . "c61aaa4c8c05")
+	(:commit . "981b4e8b2b3c3f97557188365fdbba77dc776bea")
+	(:revdesc . "981b4e8b2b3c")
 	(:authors
 	 ("David Smith" . "dsmith@stats.adelaide.edu.au")
 	 ("A.J. Rossini" . "blindglobe@gmail.com")
@@ -40555,13 +40555,13 @@
 	      ("Thanh Vuong" . "thanhvg@gmail.com"))
 	     (:maintainer "Thanh Vuong" . "thanhvg@gmail.com"))])
  (howm .
-       [(0 1 0 1 -4 20260726 1112)
+       [(0 1 0 1 -4 20261231 1142)
 	((cl-lib
 	  (0 5)))
 	"Wiki-like note-taking tool" tar
 	((:url . "https://kaorahi.github.io/howm/")
-	 (:commit . "0765a0ad0b9bac80cc739ee869fb986ed705a056")
-	 (:revdesc . "0765a0ad0b9b")
+	 (:commit . "d76a9fdd2bef66fd34eb2c102d0cb28be81b8c25")
+	 (:revdesc . "d76a9fdd2bef")
 	 (:authors
 	  ("HIRAOKA Kazuyuki" . "kakkokakko@gmail.com"))
 	 (:maintainers
@@ -62464,7 +62464,7 @@
 		("Andros Fenollosa" . "hi@andros.dev"))
 	       (:maintainer "Andros Fenollosa" . "hi@andros.dev"))])
  (org-special-block-extras .
-			   [(0 1 0 1 -4 20261231 139)
+			   [(0 1 0 1 -4 20261231 1243)
 			    ((s
 			      (1 13 1))
 			     (dash
@@ -62479,8 +62479,8 @@
 			      (2 0)))
 			    "Org's *bold*, [[links]], red:text work in details, graph, math" tar
 			    ((:url . "https://alhassy.com/org-special-block-extras")
-			     (:commit . "dc7fa950987c19027e7d759b6ac8dbcf430d1382")
-			     (:revdesc . "dc7fa950987c")
+			     (:commit . "b5b6f16d10bd2e53d357be862f062d7d3dfeaeba")
+			     (:revdesc . "b5b6f16d10bd")
 			     (:keywords "org" "blocks" "colors" "convenience")
 			     (:authors
 			      ("Musa Al-hassy" . "alhassy@gmail.com"))
@@ -63178,7 +63178,7 @@
 		   ("p-snow" . "public@p-snow.org"))
 		  (:maintainer "p-snow" . "public@p-snow.org"))])
  (org-wild-notifier .
-		    [(0 1 0 1 -4 20260127 533)
+		    [(0 1 0 1 -4 20261231 1406)
 		     ((alert
 		       (1 2))
 		      (async
@@ -63188,9 +63188,9 @@
 		      (emacs
 		       (27 1)))
 		     "Customizable org-agenda notifications" tar
-		     ((:url . "https://github.com/emacsorphanage/org-wild-notifier.el")
-		      (:commit . "9211d14128a1097f78081dd7f8ba849671604575")
-		      (:revdesc . "9211d14128a1")
+		     ((:url . "https://github.com/emacsorphanage/org-wild-notifier")
+		      (:commit . "7a9e2f06762e529e04837981ebbe495073a33a9c")
+		      (:revdesc . "7a9e2f06762e")
 		      (:keywords "calendar" "convenience")
 		      (:authors
 		       ("Artem Khramov" . "akhramov+emacs@pm.me"))
@@ -74610,15 +74610,15 @@
 		      (:revdesc . "5b2ce6783b02")
 		      (:keywords "text to speech" "dumb" "funny"))])
  (sayid .
-	[(0 1 0 1 -4 20260717 1435)
+	[(0 1 0 1 -4 20261231 712)
 	 ((emacs
 	   (28))
 	  (cider
 	   (2 0)))
 	 "Sayid nREPL middleware client" tar
 	 ((:url . "https://github.com/clojure-emacs/sayid")
-	  (:commit . "16fe77228cb3f76eee52d1be336a505f23a31223")
-	  (:revdesc . "16fe77228cb3")
+	  (:commit . "b33d47986556c9f06fda57762520befa14288993")
+	  (:revdesc . "b33d47986556")
 	  (:keywords "clojure" "cider" "debugger")
 	  (:authors
 	   ("Bill Piel" . "bill@billpiel.com"))
@@ -85177,13 +85177,13 @@
 	     ("Campbell Barton" . "ideasman42@gmail.com"))
 	    (:maintainer "Campbell Barton" . "ideasman42@gmail.com"))])
  (undo-fu-session .
-		  [(0 1 0 1 -4 20260209 754)
+		  [(0 1 0 1 -4 20261231 544)
 		   ((emacs
 		     (28 1)))
 		   "Persistent undo, available between sessions" tar
 		   ((:url . "https://codeberg.org/ideasman42/emacs-undo-fu-session")
-		    (:commit . "db5e165439c95bf36f3e48d0c87d3879cabb18f0")
-		    (:revdesc . "db5e165439c9")
+		    (:commit . "d4e3e28c9b02cf65d57f68aa01753fc4a9f1262a")
+		    (:revdesc . "d4e3e28c9b02")
 		    (:keywords "convenience")
 		    (:authors
 		     ("Campbell Barton" . "ideasman42@gmail.com"))
@@ -87285,13 +87285,13 @@
 	       ("Vince Salvino" . "mvsalvino@gmail.com"))
 	      (:maintainer "Vince Salvino" . "mvsalvino@gmail.com"))])
  (vui .
-      [(0 1 0 1 -4 20261230 2020)
+      [(0 1 0 1 -4 20261231 943)
        ((emacs
 	 (29 1)))
        "Declarative, component-based UI library" tar
        ((:url . "https://github.com/d12frosted/vui.el")
-	(:commit . "34e57fcbf512fa03fe8a21ec0f23e6aa7724ca40")
-	(:revdesc . "34e57fcbf512")
+	(:commit . "a1231884a6bb7003c862f34c1e349899eb5cddea")
+	(:revdesc . "a1231884a6bb")
 	(:keywords "ui" "widgets" "tools")
 	(:authors
 	 ("Boris Buliga" . "boris@d12frosted.io"))
