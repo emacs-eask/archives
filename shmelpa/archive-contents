@@ -1414,17 +1414,17 @@
 		   ("Matthew Carter" . "m@ahungry.com"))
 		  (:maintainer "Matthew Carter" . "m@ahungry.com"))])
  (ai-code .
-	  [(0 1 0 1 -4 20261231 923)
+	  [(0 1 0 1 -4 20270101 8)
 	   ((emacs
 	     (29 1))
 	    (transient
 	     (0 9 0))
 	    (magit
 	     (2 1 0)))
-	   "Unified interface for AI coding backends such as Codex CLI, Pi, Antigravity CLI, Claude Code, etc" tar
+	   "Agentic development environment (ADE) for Emacs" tar
 	   ((:url . "https://github.com/tninja/ai-code-interface.el")
-	    (:commit . "ddbc120ef3f9aa72ddada880e170c01d2c45a47b")
-	    (:revdesc . "ddbc120ef3f9")
+	    (:commit . "9833b9ea24d7ce264cbb37ff42c29789a1a6a247")
+	    (:revdesc . "9833b9ea24d7")
 	    (:authors
 	     ("Kang Tu" . "tninja@gmail.com"))
 	    (:maintainers
@@ -8598,15 +8598,15 @@
 	   ("Gabriele Lana" . "gabriele.lana@gmail.com"))
 	  (:maintainer "Gabriele Lana" . "gabriele.lana@gmail.com"))])
  (chirp .
-	[(0 1 0 1 -4 20261230 2329)
+	[(0 1 0 1 -4 20270101 302)
 	 ((emacs
 	   (29 1))
 	  (transient
 	   (0 7 0)))
 	 "Browse X timelines" tar
 	 ((:url . "https://github.com/LuciusChen/chirp")
-	  (:commit . "e61c1bce5b189d163d5822180a0b453d05a218a4")
-	  (:revdesc . "e61c1bce5b18")
+	  (:commit . "7a139cd47f4c4edaffff1c703496ae253b214617")
+	  (:revdesc . "7a139cd47f4c")
 	  (:keywords "convenience" "comm")
 	  (:authors
 	   ("Lucius Chen" . "chenyh572@gmail.com"))
@@ -48723,7 +48723,7 @@
 	       ("Evgeny Kurnevsky" . "kurnevsky@gmail.com"))
 	      (:maintainer "Evgeny Kurnevsky" . "kurnevsky@gmail.com"))])
  (llm-test .
-	   [(0 1 0 1 -4 20261231 109)
+	   [(0 1 0 1 -4 20270101 429)
 	    ((emacs
 	      (29 1))
 	     (llm
@@ -48734,8 +48734,8 @@
 	      (1 2)))
 	    "LLM-driven testing for packages" tar
 	    ((:url . "https://github.com/ahyatt/llm-test")
-	     (:commit . "e61898de1405b093decbf78a98219355aa96aee4")
-	     (:revdesc . "e61898de1405")
+	     (:commit . "209e0983fcde91033517337a48a6d4a829854382")
+	     (:revdesc . "209e0983fcde")
 	     (:keywords "testing" "tools")
 	     (:authors
 	      ("Andrew Hyatt" . "ahyatt@gmail.com"))
@@ -62464,7 +62464,7 @@
 		("Andros Fenollosa" . "hi@andros.dev"))
 	       (:maintainer "Andros Fenollosa" . "hi@andros.dev"))])
  (org-special-block-extras .
-			   [(0 1 0 1 -4 20261231 1822)
+			   [(0 1 0 1 -4 20270101 301)
 			    ((s
 			      (1 13 1))
 			     (dash
@@ -62479,8 +62479,8 @@
 			      (2 0)))
 			    "Org's *bold*, [[links]], red:text work in details, graph, math" tar
 			    ((:url . "https://alhassy.com/org-special-block-extras")
-			     (:commit . "73589ce899b122df03b52efdc1cc61207619c041")
-			     (:revdesc . "73589ce899b1")
+			     (:commit . "f99772cea29bd00e2887bf1640aa341e81f1c863")
+			     (:revdesc . "f99772cea29b")
 			     (:keywords "org" "blocks" "colors" "convenience")
 			     (:authors
 			      ("Musa Al-hassy" . "alhassy@gmail.com"))
@@ -73093,11 +73093,13 @@
 	    ("Junyoung Clare Jang" . "jjc9310@gmail.com"))
 	   (:maintainer "Junyoung Clare Jang" . "jjc9310@gmail.com"))])
  (revbufs .
-	  [(1 2 1 -4 20200907 2223)
-	   nil "Reverts all out-of-date buffers safely" tar
-	   ((:url . "http://www.neilvandyke.org/revbufs/")
-	    (:commit . "df3c02d3063951582c693ae12547993cec8256e2")
-	    (:revdesc . "df3c02d30639")
+	  [(0 1 0 1 -4 20270101 216)
+	   ((emacs
+	     (29 1)))
+	   "Reverts all out-of-date buffers safely" tar
+	   ((:url . "https://github.com/tychoish/revbufs")
+	    (:commit . "44c8d595c46d9e7e6fcf9c258666d8eb8c2c97d3")
+	    (:revdesc . "44c8d595c46d")
 	    (:keywords "convenience" "buffers")
 	    (:authors
 	     ("Neil Van Dyke" . "neil@neilvandyke.org"))
@@ -77075,7 +77077,7 @@
 	("Chunyang Xu" . "mail@xuchunyang.me"))
        (:maintainer "Chunyang Xu" . "mail@xuchunyang.me"))])
  (slack .
-	[(0 1 0 1 -4 20261228 2200)
+	[(0 1 0 1 -4 20270101 25)
 	 ((websocket
 	   (1 12))
 	  (request
@@ -77096,8 +77098,8 @@
 	   (0 3)))
 	 "Slack client" tar
 	 ((:url . "https://github.com/emacs-slack/emacs-slack")
-	  (:commit . "e5e912b537630f9efae2b31ab6a8ceeb285fd55c")
-	  (:revdesc . "e5e912b53763")
+	  (:commit . "791b37192608d001cc53a7de8d8aa03780c293d4")
+	  (:revdesc . "791b37192608")
 	  (:keywords "tools")
 	  (:authors
 	   ("yuya.minami" . "yuya.minami@yuyaminami-no-MacBook-Pro.local"))
@@ -78722,11 +78724,11 @@
 	   (:revdesc . "6bdb51e9a346")
 	   (:keywords "frames" "convenience"))])
  (spanish-holidays .
-		   [(0 1 0 1 -4 20251231 1119)
+		   [(0 1 0 1 -4 20261231 2019)
 		    nil "Spain holidays for calendar" tar
 		    ((:url . "https://gitlab.com/gnuhack/spanish-holidays")
-		     (:commit . "783e75d933d2b1eb4eecd549afb4a8b6f97e67a9")
-		     (:revdesc . "783e75d933d2")
+		     (:commit . "005be1c59077df6c738c8e08dc7fe216131d1b8c")
+		     (:revdesc . "005be1c59077")
 		     (:keywords "calendar")
 		     (:authors
 		      ("Carlos Pajuelo" . "carlospajuelo_@hotmail.com"))
@@ -85177,13 +85179,13 @@
 	     ("Campbell Barton" . "ideasman42@gmail.com"))
 	    (:maintainer "Campbell Barton" . "ideasman42@gmail.com"))])
  (undo-fu-session .
-		  [(0 1 0 1 -4 20261231 544)
+		  [(0 1 0 1 -4 20261231 2330)
 		   ((emacs
 		     (28 1)))
 		   "Persistent undo, available between sessions" tar
 		   ((:url . "https://codeberg.org/ideasman42/emacs-undo-fu-session")
-		    (:commit . "d4e3e28c9b02cf65d57f68aa01753fc4a9f1262a")
-		    (:revdesc . "d4e3e28c9b02")
+		    (:commit . "f93994311a8006974856faef45a844d47e9c4ba3")
+		    (:revdesc . "f93994311a80")
 		    (:keywords "convenience")
 		    (:authors
 		     ("Campbell Barton" . "ideasman42@gmail.com"))
@@ -85191,13 +85193,15 @@
 		     ("Campbell Barton" . "ideasman42@gmail.com"))
 		    (:maintainer "Campbell Barton" . "ideasman42@gmail.com"))])
  (undo-propose .
-	       [(4 0 0 1 -4 20210207 45)
+	       [(0 1 0 1 -4 20261111 1416)
 		((emacs
-		  (24 3)))
+		  (29 1))
+		 (transient
+		  (0 3 0)))
 		"Simple and safe undo navigation" tar
 		((:url . "https://github.com/jackkamm/undo-propose.el")
-		 (:commit . "91a1dfe516d90dab69c368f6669bacb2458ec5e9")
-		 (:revdesc . "91a1dfe516d9")
+		 (:commit . "7a02c2c293c4510a8870f725595016016444e357")
+		 (:revdesc . "7a02c2c293c4")
 		 (:keywords "convenience" "files" "undo" "redo" "history"))])
  (undohist .
 	   [(0 1 0 1 -4 20260103 1801)
